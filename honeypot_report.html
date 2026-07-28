@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Honeypot Security Report</title>
+<style>
+  *      { box-sizing:border-box; margin:0; padding:0; }
+  body   { background:#0d0d0d; color:#e0e0e0;
+           font-family:"Segoe UI",Arial,sans-serif; font-size:14px; padding:30px; }
+  h1     { font-size:24px; color:#00cfcf; margin-bottom:4px; }
+  h2     { font-size:15px; color:#aaa; font-weight:normal; margin-bottom:24px; }
+  h3     { font-size:13px; color:#00cfcf; text-transform:uppercase;
+           letter-spacing:1px; margin-bottom:10px; }
+  .section { background:#161616; border:1px solid #2a2a2a;
+             border-radius:8px; padding:20px; margin-bottom:20px; }
+  .grid4   { display:grid; grid-template-columns:repeat(4,1fr);
+             gap:14px; margin-bottom:16px; }
+  .box     { background:#1e1e1e; border:1px solid #2a2a2a;
+             border-radius:8px; padding:16px; text-align:center; }
+  .val     { font-size:32px; font-weight:bold; }
+  .lbl     { font-size:11px; color:#888; margin-top:4px; text-transform:uppercase; }
+  .verdict { border-left:4px solid #ff4444; padding:14px 18px;
+             background:#1a1a1a; border-radius:4px; margin-bottom:20px; }
+  table    { width:100%; border-collapse:collapse; font-size:13px; }
+  th       { text-align:left; padding:8px 10px; background:#1e1e1e; color:#888;
+             font-size:11px; text-transform:uppercase; letter-spacing:0.5px;
+             border-bottom:1px solid #333; }
+  tr:hover { background:#1c1c1c !important; }
+  .spark   { min-height:68px; display:flex; align-items:flex-end;
+             padding:4px 0; flex-wrap:wrap; }
+  .footer  { color:#444; font-size:11px; text-align:center; margin-top:30px; }
+</style>
+</head>
+<body>
+
+<h1>🛡 Ransomware Honeypot — Security Report</h1>
+<h2>Period: Last 1 hour&nbsp;|&nbsp;Generated: 2026-07-28 15:18:18</h2>
+
+<div class="verdict">🚨 &nbsp;<strong>Overall Assessment:</strong> 4 HIGH severity event(s) detected. Immediate review recommended.</div>
+
+<div class="grid4">
+  <div class="box"><div class="val" style="color:#e0e0e0;">4</div><div class="lbl">Total Events</div></div>
+  <div class="box"><div class="val" style="color:#ff4444;">4</div><div class="lbl">High Severity</div></div>
+  <div class="box"><div class="val" style="color:#ffaa00;">0</div><div class="lbl">Medium Severity</div></div>
+  <div class="box"><div class="val" style="color:#44cc88;">0</div><div class="lbl">Low Severity</div></div>
+</div>
+<div class="grid4">
+  <div class="box"><div class="val" style="color:#00cfcf;">69.75</div><div class="lbl">Peak Risk Score</div></div>
+  <div class="box"><div class="val" style="color:#00cfcf;">69.63</div><div class="lbl">Avg Risk Score</div></div>
+  <div class="box"><div class="val" style="color:#e0e0e0;">2</div><div class="lbl">Files Affected</div></div>
+  <div class="box"><div class="val" style="color:#e0e0e0;">1</div><div class="lbl">Attack Types</div></div>
+</div>
+
+<div class="section">
+  <h3>Event Timeline</h3>
+  <div class="spark"><div title="2026-07-28 15:17: 2 event(s)" style="display:inline-block;width:14px;height:60px;background:#00cfcf;margin:1px;border-radius:2px 2px 0 0;vertical-align:bottom;"></div><div title="2026-07-28 15:18: 2 event(s)" style="display:inline-block;width:14px;height:60px;background:#00cfcf;margin:1px;border-radius:2px 2px 0 0;vertical-align:bottom;"></div></div><div style="font-size:11px;color:#555;margin-top:6px;">2026-07-28 15:17 &rarr; 2026-07-28 15:18 &nbsp;(2 minute bucket(s))</div>
+  
+</div>
+
+<div class="section">
+  <h3>Attack Type Breakdown</h3>
+  <table><thead><tr><th>Attack Type</th><th>Count</th><th>Share</th></tr></thead><tbody>
+        <tr>
+          <td style="padding:6px 10px;">Ransomware: File encrypted and renamed with ransomware extension</td>
+          <td style="padding:6px 10px;text-align:center;">4</td>
+          <td style="padding:6px 10px;">
+            <div style="background:#333;border-radius:3px;height:10px;width:200px;display:inline-block;">
+              <div style="background:#00cfcf;width:200px;height:10px;border-radius:3px;"></div>
+            </div>
+            <span style="margin-left:6px;font-size:11px;">100%</span>
+          </td>
+        </tr></tbody></table>
+</div>
+
+<div class="section">
+  <h3>Files Affected (2)</h3>
+  <table><thead><tr><th>File Name</th><th>Full Path</th></tr></thead><tbody>
+        <tr>
+          <td style="padding:5px 10px;font-family:monospace;font-size:12px;">image.jpg.fake</td>
+          <td style="padding:5px 10px;font-size:11px;color:#888;">C:\Users\tanve\OneDrive\Desktop\BE major project\honeypot\image.jpg.fake</td>
+        </tr>
+        <tr>
+          <td style="padding:5px 10px;font-family:monospace;font-size:12px;">document.pdf.fake</td>
+          <td style="padding:5px 10px;font-size:11px;color:#888;">C:\Users\tanve\OneDrive\Desktop\BE major project\honeypot\document.pdf.fake</td>
+        </tr></tbody></table>
+</div>
+
+<div class="section">
+  <h3>All Events (4)</h3>
+  <table>
+     <thead><tr>
+       <th>Time</th><th>Severity</th><th>Reason</th>
+       <th>File</th><th>Full Path</th><th>Risk Score</th>
+     </tr></thead>
+     <tbody>
+        <tr style="background:#2d0808;border-bottom:1px solid #222;">
+          <td style="padding:7px 10px;font-size:12px;white-space:nowrap;">2026-07-28 15:18:13</td>
+          <td style="padding:7px 10px;"><span style="background:#ff4444;color:#fff;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:bold;">HIGH</span></td>
+          <td style="padding:7px 10px;font-size:12px;">Ransomware: File encrypted and renamed with ransomware extension</td>
+          <td style="padding:7px 10px;font-family:monospace;font-size:12px;">image.jpg.fake</td>
+          <td style="padding:7px 10px;font-size:11px;color:#777;max-width:260px;
+                     overflow:hidden;text-overflow:ellipsis;white-space:nowrap;"
+              title="C:\Users\tanve\OneDrive\Desktop\BE major project\honeypot\image.jpg.fake">C:\Users\tanve\OneDrive\Desktop\BE major project\honeypot\image.jpg.fake</td>
+          <td style="padding:7px 10px;"><div style="background:#222;border-radius:4px;height:8px;width:100px;display:inline-block;vertical-align:middle;"><div style="background:#ffaa00;width:69px;height:8px;border-radius:4px;"></div></div><span style="margin-left:6px;font-size:12px;">69.52</span></td>
+        </tr>
+        <tr style="background:#2d0808;border-bottom:1px solid #222;">
+          <td style="padding:7px 10px;font-size:12px;white-space:nowrap;">2026-07-28 15:18:13</td>
+          <td style="padding:7px 10px;"><span style="background:#ff4444;color:#fff;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:bold;">HIGH</span></td>
+          <td style="padding:7px 10px;font-size:12px;">Ransomware: File encrypted and renamed with ransomware extension</td>
+          <td style="padding:7px 10px;font-family:monospace;font-size:12px;">image.jpg.fake</td>
+          <td style="padding:7px 10px;font-size:11px;color:#777;max-width:260px;
+                     overflow:hidden;text-overflow:ellipsis;white-space:nowrap;"
+              title="C:\Users\tanve\OneDrive\Desktop\BE major project\honeypot\image.jpg.fake">C:\Users\tanve\OneDrive\Desktop\BE major project\honeypot\image.jpg.fake</td>
+          <td style="padding:7px 10px;"><div style="background:#222;border-radius:4px;height:8px;width:100px;display:inline-block;vertical-align:middle;"><div style="background:#ffaa00;width:69px;height:8px;border-radius:4px;"></div></div><span style="margin-left:6px;font-size:12px;">69.52</span></td>
+        </tr>
+        <tr style="background:#2d0808;border-bottom:1px solid #222;">
+          <td style="padding:7px 10px;font-size:12px;white-space:nowrap;">2026-07-28 15:17:56</td>
+          <td style="padding:7px 10px;"><span style="background:#ff4444;color:#fff;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:bold;">HIGH</span></td>
+          <td style="padding:7px 10px;font-size:12px;">Ransomware: File encrypted and renamed with ransomware extension</td>
+          <td style="padding:7px 10px;font-family:monospace;font-size:12px;">document.pdf.fake</td>
+          <td style="padding:7px 10px;font-size:11px;color:#777;max-width:260px;
+                     overflow:hidden;text-overflow:ellipsis;white-space:nowrap;"
+              title="C:\Users\tanve\OneDrive\Desktop\BE major project\honeypot\document.pdf.fake">C:\Users\tanve\OneDrive\Desktop\BE major project\honeypot\document.pdf.fake</td>
+          <td style="padding:7px 10px;"><div style="background:#222;border-radius:4px;height:8px;width:100px;display:inline-block;vertical-align:middle;"><div style="background:#ffaa00;width:69px;height:8px;border-radius:4px;"></div></div><span style="margin-left:6px;font-size:12px;">69.75</span></td>
+        </tr>
+        <tr style="background:#2d0808;border-bottom:1px solid #222;">
+          <td style="padding:7px 10px;font-size:12px;white-space:nowrap;">2026-07-28 15:17:56</td>
+          <td style="padding:7px 10px;"><span style="background:#ff4444;color:#fff;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:bold;">HIGH</span></td>
+          <td style="padding:7px 10px;font-size:12px;">Ransomware: File encrypted and renamed with ransomware extension</td>
+          <td style="padding:7px 10px;font-family:monospace;font-size:12px;">document.pdf.fake</td>
+          <td style="padding:7px 10px;font-size:11px;color:#777;max-width:260px;
+                     overflow:hidden;text-overflow:ellipsis;white-space:nowrap;"
+              title="C:\Users\tanve\OneDrive\Desktop\BE major project\honeypot\document.pdf.fake">C:\Users\tanve\OneDrive\Desktop\BE major project\honeypot\document.pdf.fake</td>
+          <td style="padding:7px 10px;"><div style="background:#222;border-radius:4px;height:8px;width:100px;display:inline-block;vertical-align:middle;"><div style="background:#ffaa00;width:69px;height:8px;border-radius:4px;"></div></div><span style="margin-left:6px;font-size:12px;">69.75</span></td>
+        </tr></tbody>
+   </table>
+</div>
+
+<div class="footer">
+  Ransomware Honeypot Detection System &nbsp;|&nbsp;
+  Report covers 1h window ending 2026-07-28 15:18:18
+</div>
+</body>
+</html>

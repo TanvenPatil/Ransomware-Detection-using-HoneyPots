@@ -1,0 +1,1539 @@
+2026-03-06 14:01:51,288 - INFO - Honeypot monitoring thread started.
+2026-03-06 14:01:51,288 - INFO - Monitoring started.
+2026-03-06 14:01:51,291 - INFO - \U0001f7e2 Honeypot monitoring started.
+2026-03-06 14:01:59,487 - INFO - \u2705 Fake ransomware attack completed.
+2026-03-06 14:02:13,234 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Suspicious File Drop: New file created in honeypot
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\document.pdf.fake.fake
+Risk Score: 50.52 (Medium)
+
+2026-03-06 14:02:32,106 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Suspicious File Drop: New file created in honeypot
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\image.jpg.fake.fake
+Risk Score: 27.32 (Low)
+
+2026-03-06 14:02:34,994 - INFO - Low risk detected – minimal alert triggered.
+2026-03-06 14:02:41,101 - INFO - \u2705 Fake ransomware attack completed.
+2026-03-06 14:02:47,009 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Suspicious File Drop: New file created in honeypot
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\photo.jpg.fake.fake
+Risk Score: 0.00 (Low)
+
+2026-03-06 14:02:49,307 - INFO - Low risk detected – minimal alert triggered.
+2026-03-06 14:02:59,573 - INFO - \u2705 Fake ransomware attack completed.
+2026-03-06 14:03:01,111 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Suspicious File Drop: New file created in honeypot
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\readme.txt.fake.fake
+Risk Score: 46.79 (Medium)
+
+2026-03-06 14:03:13,448 - INFO - Stop signal sent to monitoring thread...
+2026-03-06 14:03:17,901 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Suspicious File Drop: New file created in honeypot
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\report.pdf.fake.fake
+Risk Score: 49.99 (Medium)
+
+2026-03-06 14:03:18,451 - WARNING - \u26a0\ufe0f Monitoring thread did not exit cleanly!
+2026-03-06 14:03:18,452 - INFO - \U0001f6d1 Monitoring stopped for file restoration.
+2026-03-06 14:03:20,502 - INFO - \U0001f9f9 Backup folder cleaned successfully.
+2026-03-06 14:03:22,504 - INFO - Honeypot monitoring thread started.
+2026-03-06 14:03:22,504 - INFO - Monitoring started.
+2026-03-06 14:03:22,504 - INFO - \u2705 Restored 24 files and restarted monitoring.
+2026-03-06 14:03:22,527 - INFO - \U0001f7e2 Honeypot monitoring started.
+2026-03-06 14:03:34,852 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Suspicious File Drop: New file created in honeypot
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\sample.txt.fake.fake
+Risk Score: 48.47 (Medium)
+
+2026-03-06 14:03:47,843 - INFO - Stop signal sent to monitoring thread...
+2026-03-06 14:03:47,955 - INFO - \U0001f6d1 Honeypot monitoring stopped by stop signal.
+2026-03-06 14:03:47,955 - INFO - Honeypot monitoring thread exited.
+2026-03-06 14:03:47,955 - INFO - \u2705 Monitoring stopped completely and safely.
+2026-03-06 14:03:53,124 - INFO - Monitoring not active or already stopped.
+2026-03-06 14:03:53,125 - INFO - \U0001f6d1 Monitoring stopped for file restoration.
+2026-03-06 14:03:53,226 - WARNING - \u26a0\ufe0f No backup folder found to restore.
+2026-03-06 14:03:53,226 - INFO - Honeypot monitoring thread started.
+2026-03-06 14:03:53,226 - INFO - Monitoring started.
+2026-03-06 14:03:53,631 - INFO - \U0001f7e2 Honeypot monitoring started.
+2026-03-06 14:03:58,586 - CRITICAL - HONEYPOT ALERT – MEDIUM SEVERITY
+Reason: File Tampering: Content modified without encryption (hash mismatch, normal entropy)
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\document.pdf
+Risk Score: 50.52 (Medium)
+
+2026-03-06 14:08:55,679 - INFO - Honeypot monitoring thread started.
+2026-03-06 14:08:55,679 - INFO - Monitoring started.
+2026-03-06 14:08:55,681 - INFO - \U0001f7e2 Honeypot monitoring started.
+2026-03-06 14:09:06,457 - INFO - \u26a0\ufe0f Starting HIGH difficulty attack simulation.
+2026-03-06 14:09:06,468 - INFO - \u2705 HIGH difficulty attack completed (encryption + rename).
+2026-03-06 14:09:19,304 - CRITICAL - HONEYPOT ALERT – MEDIUM SEVERITY
+Reason: File Tampering: Content modified without encryption (hash mismatch, normal entropy)
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\document.pdf
+Risk Score: 50.52 (Medium)
+
+2026-03-06 14:09:39,724 - CRITICAL - HONEYPOT ALERT – MEDIUM SEVERITY
+Reason: File Tampering: Content modified without encryption (hash mismatch, normal entropy)
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\image.jpg
+Risk Score: 27.32 (Low)
+
+2026-03-06 14:09:45,841 - INFO - Low risk detected – minimal alert triggered.
+2026-03-06 14:10:00,285 - CRITICAL - HONEYPOT ALERT – MEDIUM SEVERITY
+Reason: File Tampering: Content modified without encryption (hash mismatch, normal entropy)
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\photo.jpg
+Risk Score: 27.32 (Low)
+
+2026-03-06 14:10:02,699 - INFO - Low risk detected – minimal alert triggered.
+2026-03-06 14:10:06,304 - INFO - Stop signal sent to monitoring thread...
+2026-03-06 14:10:11,402 - WARNING - \u26a0\ufe0f Monitoring thread did not exit cleanly!
+2026-03-06 14:10:11,412 - INFO - Honeypot monitoring thread started.
+2026-03-06 14:10:11,412 - INFO - Monitoring started.
+2026-03-06 14:10:11,415 - INFO - \U0001f7e2 Honeypot monitoring started.
+2026-03-06 14:10:14,534 - CRITICAL - HONEYPOT ALERT – MEDIUM SEVERITY
+Reason: File Tampering: Content modified without encryption (hash mismatch, normal entropy)
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\readme.txt
+Risk Score: 46.79 (Medium)
+
+2026-03-06 14:10:18,375 - INFO - Stop signal sent to monitoring thread...
+2026-03-06 14:10:18,518 - INFO - \U0001f6d1 Stop signal received – exiting detection loop.
+2026-03-06 14:10:18,518 - INFO - Honeypot monitoring thread exited.
+2026-03-06 14:10:18,519 - INFO - \u2705 Monitoring stopped completely and safely.
+2026-03-06 14:10:23,549 - INFO - Monitoring not active or already stopped.
+2026-03-06 14:10:23,729 - INFO - \U0001f6d1 Monitoring stopped for file restoration.
+2026-03-06 14:10:26,927 - INFO - \U0001f9f9 Backup folder cleaned successfully.
+2026-03-06 14:10:27,607 - CRITICAL - HONEYPOT ALERT – MEDIUM SEVERITY
+Reason: File Tampering: Content modified without encryption (hash mismatch, normal entropy)
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\report.pdf
+Risk Score: 49.99 (Medium)
+
+2026-03-06 14:10:28,929 - INFO - Honeypot monitoring thread started.
+2026-03-06 14:10:28,929 - INFO - Monitoring started.
+2026-03-06 14:10:28,930 - INFO - \u2705 Restored 6 files and restarted monitoring.
+2026-03-06 14:10:28,936 - INFO - \U0001f7e2 Honeypot monitoring started.
+2026-03-06 14:10:43,756 - CRITICAL - HONEYPOT ALERT – MEDIUM SEVERITY
+Reason: File Tampering: Content modified without encryption (hash mismatch, normal entropy)
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\sample.txt
+Risk Score: 48.47 (Medium)
+
+2026-03-06 14:11:04,170 - CRITICAL - HONEYPOT ALERT – MEDIUM SEVERITY
+Reason: File deleted in honeypot
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\document.pdf.fake
+Risk Score: 0.00 (Low)
+
+2026-03-06 14:11:11,358 - INFO - Low risk detected – minimal alert triggered.
+2026-03-06 14:19:45,116 - INFO - Honeypot monitoring thread started.
+2026-03-06 14:19:45,116 - INFO - Monitoring started.
+2026-03-06 14:19:45,117 - INFO - \U0001f7e2 Honeypot monitoring started.
+2026-03-06 14:20:02,639 - INFO - \u2705 Fake ransomware attack completed.
+2026-03-06 14:20:17,144 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Suspicious File Drop: New file created in honeypot
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\document.pdf.fake
+Risk Score: 50.52 (Medium)
+
+2026-03-06 14:20:41,790 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Suspicious File Drop: New file created in honeypot
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\image.jpg.fake
+Risk Score: 27.32 (Low)
+
+2026-03-06 14:20:47,933 - INFO - Low risk detected – minimal alert triggered.
+2026-03-06 14:20:55,702 - INFO - Stop signal sent to monitoring thread...
+2026-03-06 14:20:59,542 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Suspicious File Drop: New file created in honeypot
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\photo.jpg.fake
+Risk Score: 27.32 (Low)
+
+2026-03-06 14:21:00,704 - WARNING - \u26a0\ufe0f Monitoring thread did not exit cleanly!
+2026-03-06 14:21:00,785 - INFO - Low risk detected – minimal alert triggered.
+2026-03-06 14:21:00,787 - INFO - \U0001f6d1 Honeypot monitoring stopped by stop signal.
+2026-03-06 14:21:00,787 - INFO - Honeypot monitoring thread exited.
+2026-03-06 14:21:29,386 - INFO - Monitoring not active or already stopped.
+2026-03-06 14:21:29,386 - INFO - \U0001f6d1 Monitoring stopped for file restoration.
+2026-03-06 14:21:31,406 - INFO - \U0001f9f9 Backup folder cleaned successfully.
+2026-03-06 14:21:33,407 - INFO - Honeypot monitoring thread started.
+2026-03-06 14:21:33,407 - INFO - Monitoring started.
+2026-03-06 14:21:33,407 - INFO - \u2705 Restored 6 files and restarted monitoring.
+2026-03-06 14:21:33,412 - INFO - \U0001f7e2 Honeypot monitoring started.
+2026-03-06 14:25:09,911 - INFO - Honeypot monitoring thread started.
+2026-03-06 14:25:09,911 - INFO - Monitoring started.
+2026-03-06 14:25:09,912 - INFO - \U0001f7e2 Honeypot monitoring started.
+2026-03-06 14:25:17,630 - INFO - \u2705 Fake ransomware attack completed.
+2026-03-06 14:25:30,326 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Suspicious File Drop: New file created in honeypot
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\document.pdf.fake
+Risk Score: 50.52 (Medium)
+
+2026-03-06 14:25:52,183 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Suspicious File Drop: New file created in honeypot
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\image.jpg.fake
+Risk Score: 27.32 (Low)
+
+2026-03-06 14:25:57,339 - INFO - Low risk detected – minimal alert triggered.
+2026-03-06 14:26:06,830 - INFO - Stop signal sent to monitoring thread...
+2026-03-06 14:26:09,541 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Suspicious File Drop: New file created in honeypot
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\photo.jpg.fake
+Risk Score: 27.32 (Low)
+
+2026-03-06 14:26:10,720 - INFO - Low risk detected – minimal alert triggered.
+2026-03-06 14:26:10,722 - INFO - \U0001f6d1 Honeypot monitoring stopped by stop signal.
+2026-03-06 14:26:10,722 - INFO - Honeypot monitoring thread exited.
+2026-03-06 14:26:10,723 - INFO - \u2705 Monitoring stopped completely and safely.
+2026-03-06 14:26:19,970 - INFO - Monitoring not active or already stopped.
+2026-03-06 14:26:19,970 - INFO - \U0001f6d1 Monitoring stopped for file restoration.
+2026-03-06 14:26:21,995 - INFO - \U0001f9f9 Backup folder cleaned successfully.
+2026-03-06 14:26:23,997 - INFO - \u2705 Restored 6 files successfully.
+2026-03-06 14:26:57,436 - INFO - Monitoring not active or already stopped.
+2026-03-06 14:26:57,437 - INFO - \U0001f6d1 Monitoring stopped for file restoration.
+2026-03-06 14:26:57,437 - WARNING - \u26a0\ufe0f No backup folder found to restore.
+2026-03-06 14:26:57,438 - INFO - Honeypot monitoring thread started.
+2026-03-06 14:26:57,438 - INFO - Monitoring started.
+2026-03-06 14:26:57,440 - INFO - \U0001f7e2 Honeypot monitoring started.
+2026-03-06 14:30:07,020 - INFO - Honeypot monitoring thread started.
+2026-03-06 14:30:07,020 - INFO - Monitoring started.
+2026-03-06 14:30:07,022 - INFO - \U0001f7e2 Honeypot monitoring started.
+2026-03-06 14:30:11,425 - INFO - \u2705 Fake ransomware attack completed.
+2026-03-06 14:30:25,709 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Suspicious File Drop: New file created in honeypot
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\document.pdf.fake
+Risk Score: 50.52 (Medium)
+
+2026-03-06 14:30:33,076 - INFO - Stop signal sent to monitoring thread...
+2026-03-06 14:30:38,123 - WARNING - \u26a0\ufe0f Monitoring thread did not exit cleanly!
+2026-03-06 14:30:41,622 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Suspicious File Drop: New file created in honeypot
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\image.jpg.fake
+Risk Score: 27.32 (Low)
+
+2026-03-06 14:30:46,097 - INFO - Low risk detected – minimal alert triggered.
+2026-03-06 14:30:46,099 - INFO - \U0001f6d1 Honeypot monitoring stopped by stop signal.
+2026-03-06 14:30:46,099 - INFO - Honeypot monitoring thread exited.
+2026-03-06 14:31:23,098 - INFO - Monitoring not active or already stopped.
+2026-03-06 14:31:23,098 - INFO - \U0001f6d1 Monitoring stopped for file restoration.
+2026-03-06 14:31:25,120 - INFO - \U0001f9f9 Backup folder cleaned successfully.
+2026-03-06 14:31:27,122 - INFO - \u2705 Restored 6 files successfully.
+2026-03-06 14:33:52,419 - INFO - Honeypot monitoring thread started.
+2026-03-06 14:33:52,419 - INFO - Monitoring started.
+2026-03-06 14:33:52,421 - INFO - \U0001f7e2 Honeypot monitoring started.
+2026-03-06 14:34:06,592 - INFO - \u2705 Fake ransomware attack completed.
+2026-03-06 14:34:20,497 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Suspicious File Drop: New file created in honeypot
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\document.pdf.fake
+Risk Score: 50.52 (Medium)
+
+2026-03-06 14:34:34,780 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Suspicious File Drop: New file created in honeypot
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\image.jpg.fake
+Risk Score: 27.32 (Low)
+
+2026-03-06 14:34:36,596 - INFO - Low risk detected – minimal alert triggered.
+2026-03-06 14:34:45,879 - INFO - Stop signal sent to monitoring thread...
+2026-03-06 14:34:48,277 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Suspicious File Drop: New file created in honeypot
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\photo.jpg.fake
+Risk Score: 27.32 (Low)
+
+2026-03-06 14:34:49,549 - INFO - Low risk detected – minimal alert triggered.
+2026-03-06 14:34:49,551 - INFO - \U0001f6d1 Honeypot monitoring stopped by stop signal.
+2026-03-06 14:34:49,551 - INFO - Honeypot monitoring thread exited.
+2026-03-06 14:34:49,556 - INFO - \u2705 Monitoring stopped completely and safely.
+2026-03-06 14:34:51,344 - INFO - Monitoring not active or already stopped.
+2026-03-06 14:34:51,344 - INFO - \U0001f6d1 Monitoring stopped for file restoration.
+2026-03-06 14:34:53,365 - INFO - \U0001f9f9 Backup folder cleaned successfully.
+2026-03-06 14:34:55,366 - INFO - \u2705 Restored 6 files successfully.
+2026-03-06 14:38:58,137 - INFO - Honeypot monitoring thread started.
+2026-03-06 14:38:58,137 - INFO - Monitoring started.
+2026-03-06 14:38:58,138 - INFO - \U0001f7e2 Honeypot monitoring started.
+2026-03-06 14:39:01,350 - INFO - \u2705 Fake ransomware attack completed.
+2026-03-06 14:39:14,008 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Suspicious File Drop: New file created in honeypot
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\document.pdf.fake
+Risk Score: 50.52 (Medium)
+
+2026-03-06 14:39:25,988 - INFO - Stop signal sent to monitoring thread...
+2026-03-06 14:39:27,562 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Suspicious File Drop: New file created in honeypot
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\image.jpg.fake
+Risk Score: 27.32 (Low)
+
+2026-03-06 14:39:30,416 - INFO - Low risk detected – minimal alert triggered.
+2026-03-06 14:39:30,419 - INFO - \U0001f6d1 Honeypot monitoring stopped by stop signal.
+2026-03-06 14:39:30,419 - INFO - Honeypot monitoring thread exited.
+2026-03-06 14:39:30,419 - INFO - \u2705 Monitoring stopped completely and safely.
+2026-03-06 14:44:45,402 - INFO - Honeypot monitoring thread started.
+2026-03-06 14:44:45,402 - INFO - Monitoring started.
+2026-03-06 14:44:45,403 - INFO - \U0001f7e2 Honeypot monitoring started.
+2026-03-06 14:44:57,727 - INFO - \u2705 Fake ransomware attack completed.
+2026-03-06 14:45:12,611 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Suspicious File Drop: New file created in honeypot
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\document.pdf.fake.fake
+Risk Score: 50.52 (Medium)
+
+2026-03-06 14:45:27,704 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Suspicious File Drop: New file created in honeypot
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\image.jpg.fake.fake
+Risk Score: 27.32 (Low)
+
+2026-03-06 14:45:29,597 - INFO - Low risk detected – minimal alert triggered.
+2026-03-06 14:45:41,922 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Suspicious File Drop: New file created in honeypot
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\photo.jpg.fake.fake
+Risk Score: 27.32 (Low)
+
+2026-03-06 14:45:43,268 - INFO - Low risk detected – minimal alert triggered.
+2026-03-06 14:45:55,670 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Suspicious File Drop: New file created in honeypot
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\readme.txt.fake.fake
+Risk Score: 46.79 (Medium)
+
+2026-03-06 14:46:09,204 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Suspicious File Drop: New file created in honeypot
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\report.pdf.fake.fake
+Risk Score: 49.99 (Medium)
+
+2026-03-06 14:46:23,012 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Suspicious File Drop: New file created in honeypot
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\sample.txt.fake.fake
+Risk Score: 48.47 (Medium)
+
+2026-03-06 14:46:46,152 - CRITICAL - HONEYPOT ALERT – MEDIUM SEVERITY
+Reason: File deleted in honeypot
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\document.pdf.fake
+Risk Score: 0.00 (Low)
+
+2026-03-06 14:46:47,924 - INFO - Low risk detected – minimal alert triggered.
+2026-03-06 14:47:05,824 - CRITICAL - HONEYPOT ALERT – MEDIUM SEVERITY
+Reason: File deleted in honeypot
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\image.jpg.fake
+Risk Score: 0.00 (Low)
+
+2026-03-06 14:47:09,031 - INFO - Low risk detected – minimal alert triggered.
+2026-03-06 14:47:22,759 - INFO - Stop signal sent to monitoring thread...
+2026-03-06 14:47:24,226 - CRITICAL - HONEYPOT ALERT – MEDIUM SEVERITY
+Reason: File deleted in honeypot
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\photo.jpg.fake
+Risk Score: 0.00 (Low)
+
+2026-03-06 14:47:25,637 - INFO - Low risk detected – minimal alert triggered.
+2026-03-06 14:47:25,637 - INFO - \U0001f6d1 Honeypot monitoring stopped by stop signal.
+2026-03-06 14:47:25,637 - INFO - Honeypot monitoring thread exited.
+2026-03-06 14:47:25,641 - INFO - \u2705 Monitoring stopped completely and safely.
+2026-03-06 14:47:28,920 - INFO - Monitoring not active or already stopped.
+2026-03-06 14:47:28,921 - INFO - \U0001f6d1 Monitoring stopped for file restoration.
+2026-03-06 14:47:30,954 - INFO - \U0001f9f9 Backup folder cleaned successfully.
+2026-03-06 14:47:32,955 - INFO - \u2705 Restored 12 files successfully.
+2026-03-06 14:47:49,489 - INFO - Monitoring not active or already stopped.
+2026-03-06 14:47:49,489 - INFO - \U0001f6d1 Monitoring stopped for file restoration.
+2026-03-06 14:47:49,490 - WARNING - \u26a0\ufe0f No backup folder found to restore.
+2026-03-06 14:47:49,490 - INFO - Honeypot monitoring thread started.
+2026-03-06 14:47:49,490 - INFO - Monitoring started.
+2026-03-06 14:47:49,493 - INFO - \U0001f7e2 Honeypot monitoring started.
+2026-03-06 14:48:29,747 - INFO - Honeypot monitoring thread started.
+2026-03-06 14:48:29,747 - INFO - Monitoring started.
+2026-03-06 14:48:29,754 - INFO - \U0001f7e2 Honeypot monitoring started.
+2026-03-06 14:48:31,645 - INFO - \u2705 Fake ransomware attack completed.
+2026-03-06 14:48:44,513 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Suspicious File Drop: New file created in honeypot
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\document.pdf.fake
+Risk Score: 50.52 (Medium)
+
+2026-03-06 14:48:59,517 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Suspicious File Drop: New file created in honeypot
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\image.jpg.fake
+Risk Score: 27.32 (Low)
+
+2026-03-06 14:49:01,007 - INFO - Low risk detected – minimal alert triggered.
+2026-03-06 14:49:06,161 - INFO - Stop signal sent to monitoring thread...
+2026-03-06 14:49:11,234 - WARNING - \u26a0\ufe0f Monitoring thread did not exit cleanly!
+2026-03-06 14:49:13,182 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Suspicious File Drop: New file created in honeypot
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\photo.jpg.fake
+Risk Score: 27.32 (Low)
+
+2026-03-06 14:49:14,190 - INFO - Low risk detected – minimal alert triggered.
+2026-03-06 14:49:14,191 - INFO - \U0001f6d1 Honeypot monitoring stopped by stop signal.
+2026-03-06 14:49:14,191 - INFO - Honeypot monitoring thread exited.
+2026-03-06 14:49:18,232 - INFO - Monitoring not active or already stopped.
+2026-03-06 14:49:18,232 - INFO - \U0001f6d1 Monitoring stopped for file restoration.
+2026-03-06 14:49:20,256 - INFO - \U0001f9f9 Backup folder cleaned successfully.
+2026-03-06 14:49:22,259 - INFO - \u2705 Restored 6 files successfully.
+2026-03-06 14:51:29,052 - INFO - Honeypot monitoring thread started.
+2026-03-06 14:51:29,052 - INFO - Monitoring started.
+2026-03-06 14:51:29,053 - INFO - \U0001f7e2 Honeypot monitoring started.
+2026-03-06 14:51:30,241 - INFO - \u2705 Fake ransomware attack completed.
+2026-03-06 14:51:43,745 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Suspicious File Drop: New file created in honeypot
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\document.pdf.fake
+Risk Score: 50.52 (High)
+
+2026-03-06 14:52:22,818 - INFO - \u2705 Fake ransomware attack completed.
+2026-03-06 14:52:40,647 - INFO - Stop signal sent to monitoring thread...
+2026-03-06 14:52:45,653 - WARNING - \u26a0\ufe0f Monitoring thread did not exit cleanly!
+2026-03-06 14:52:53,323 - INFO - Monitoring not active or already stopped.
+2026-03-06 14:52:53,323 - INFO - \U0001f6d1 Monitoring stopped for file restoration.
+2026-03-06 14:52:55,354 - INFO - \U0001f9f9 Backup folder cleaned successfully.
+2026-03-06 14:52:57,355 - INFO - \u2705 Restored 12 files successfully.
+2026-03-06 14:56:18,127 - INFO - Honeypot monitoring thread started.
+2026-03-06 14:56:18,127 - INFO - Monitoring started.
+2026-03-06 14:56:18,129 - INFO - \U0001f7e2 Honeypot monitoring started.
+2026-03-06 14:56:41,823 - INFO - \u2705 Fake ransomware attack completed.
+2026-03-06 14:56:56,614 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Suspicious File Drop: New file created in honeypot
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\document.pdf.fake.fake
+Risk Score: 50.52 (High)
+
+2026-03-06 14:57:01,141 - INFO - Stop signal sent to monitoring thread...
+2026-03-06 14:57:06,283 - WARNING - \u26a0\ufe0f Monitoring thread did not exit cleanly!
+2026-03-06 14:57:08,611 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Suspicious File Drop: New file created in honeypot
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\image.jpg.fake.fake
+Risk Score: 27.32 (High)
+
+2026-03-06 14:57:08,622 - INFO - \U0001f6d1 Honeypot monitoring stopped by stop signal.
+2026-03-06 14:57:08,622 - INFO - Honeypot monitoring thread exited.
+2026-03-06 14:57:15,798 - INFO - Monitoring not active or already stopped.
+2026-03-06 14:57:15,799 - INFO - \U0001f6d1 Monitoring stopped for file restoration.
+2026-03-06 14:57:17,836 - INFO - \U0001f9f9 Backup folder cleaned successfully.
+2026-03-06 14:57:19,837 - INFO - \u2705 Restored 12 files successfully.
+2026-03-06 15:09:16,724 - INFO - Honeypot monitoring thread started.
+2026-03-06 15:09:16,724 - INFO - Monitoring started.
+2026-03-06 15:09:16,726 - INFO - \U0001f7e2 Honeypot monitoring started.
+2026-03-06 15:09:22,846 - INFO - \u2705 Fake ransomware attack completed.
+2026-03-06 15:09:37,233 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Suspicious File Drop: New file created in honeypot
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\document.pdf.fake
+Risk Score: 50.52 (High)
+
+2026-03-06 15:09:46,525 - INFO - Stop signal sent to monitoring thread...
+2026-03-06 15:09:49,150 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Suspicious File Drop: New file created in honeypot
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\image.jpg.fake
+Risk Score: 27.32 (High)
+
+2026-03-06 15:09:49,167 - INFO - \U0001f6d1 Honeypot monitoring stopped by stop signal.
+2026-03-06 15:09:49,167 - INFO - Honeypot monitoring thread exited.
+2026-03-06 15:09:49,167 - INFO - \u2705 Monitoring stopped completely and safely.
+2026-03-06 15:09:56,207 - INFO - Monitoring not active or already stopped.
+2026-03-06 15:09:56,208 - INFO - \U0001f6d1 Monitoring stopped for file restoration.
+2026-03-06 15:09:58,231 - INFO - \U0001f9f9 Backup folder cleaned successfully.
+2026-03-06 15:10:00,232 - INFO - \u2705 Restored 6 files successfully.
+2026-03-06 15:10:02,403 - INFO - Honeypot monitoring thread started.
+2026-03-06 15:10:02,403 - INFO - Monitoring started.
+2026-03-06 15:10:02,409 - INFO - \U0001f7e2 Honeypot monitoring started.
+2026-03-06 15:10:04,291 - INFO - \u2705 Fake ransomware attack completed.
+2026-03-06 15:10:15,965 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Suspicious File Drop: New file created in honeypot
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\document.pdf.fake
+Risk Score: 50.52 (High)
+
+2026-03-06 15:10:27,810 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Suspicious File Drop: New file created in honeypot
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\image.jpg.fake
+Risk Score: 27.32 (High)
+
+2026-03-06 15:10:28,842 - INFO - Stop signal sent to monitoring thread...
+2026-03-06 15:10:33,952 - WARNING - \u26a0\ufe0f Monitoring thread did not exit cleanly!
+2026-03-06 15:10:36,063 - INFO - Monitoring not active or already stopped.
+2026-03-06 15:10:36,063 - INFO - \U0001f6d1 Monitoring stopped for file restoration.
+2026-03-06 15:10:39,562 - INFO - \U0001f9f9 Backup folder cleaned successfully.
+2026-03-06 15:10:39,646 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Suspicious File Drop: New file created in honeypot
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\photo.jpg.fake
+Risk Score: 0.00 (High)
+
+2026-03-06 15:10:39,662 - INFO - \U0001f6d1 Honeypot monitoring stopped by stop signal.
+2026-03-06 15:10:39,662 - INFO - Honeypot monitoring thread exited.
+2026-03-06 15:10:41,564 - INFO - \u2705 Restored 6 files successfully.
+2026-03-06 15:18:08,113 - INFO - Honeypot monitoring thread started.
+2026-03-06 15:18:08,113 - INFO - Monitoring started.
+2026-03-06 15:18:08,115 - INFO - \U0001f7e2 Honeypot monitoring started.
+2026-03-06 15:18:08,685 - INFO - \u2705 Fake ransomware attack completed.
+2026-03-06 15:18:22,263 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Suspicious File Drop: New file created in honeypot
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\document.pdf.fake
+Risk Score: 50.52 (High)
+
+2026-03-06 15:18:33,921 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Suspicious File Drop: New file created in honeypot
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\image.jpg.fake
+Risk Score: 27.32 (High)
+
+2026-03-06 15:18:46,716 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Suspicious File Drop: New file created in honeypot
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\photo.jpg.fake
+Risk Score: 27.32 (High)
+
+2026-03-06 15:18:59,913 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Suspicious File Drop: New file created in honeypot
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\readme.txt.fake
+Risk Score: 46.79 (High)
+
+2026-03-06 15:19:13,182 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Suspicious File Drop: New file created in honeypot
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\report.pdf.fake
+Risk Score: 49.99 (High)
+
+2026-03-06 15:19:23,071 - INFO - Stop signal sent to monitoring thread...
+2026-03-06 15:19:27,445 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Suspicious File Drop: New file created in honeypot
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\sample.txt.fake
+Risk Score: 48.47 (High)
+
+2026-03-06 15:19:27,461 - INFO - \U0001f6d1 Honeypot monitoring stopped by stop signal.
+2026-03-06 15:19:27,461 - INFO - Honeypot monitoring thread exited.
+2026-03-06 15:19:27,461 - INFO - \u2705 Monitoring stopped completely and safely.
+2026-03-06 15:19:34,930 - INFO - Monitoring not active or already stopped.
+2026-03-06 15:19:34,930 - INFO - \U0001f6d1 Monitoring stopped for file restoration.
+2026-03-06 15:19:36,956 - INFO - \U0001f9f9 Backup folder cleaned successfully.
+2026-03-06 15:19:38,958 - INFO - \u2705 Restored 6 files successfully.
+2026-03-06 15:27:56,571 - INFO - Honeypot monitoring thread started.
+2026-03-06 15:27:56,572 - INFO - Monitoring started.
+2026-03-06 15:27:56,573 - INFO - \U0001f7e2 Honeypot monitoring started.
+2026-03-06 15:28:09,340 - INFO - File drop (malicious .exe) simulation completed.
+2026-03-06 15:28:22,834 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Suspicious File Drop: New file created in honeypot
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\payload_dropper.exe
+Risk Score: 30.13 (High)
+
+2026-03-06 15:28:48,379 - INFO - Stop signal sent to monitoring thread...
+2026-03-06 15:28:48,479 - INFO - \U0001f6d1 Stop signal received – exiting detection loop.
+2026-03-06 15:28:48,479 - INFO - Honeypot monitoring thread exited.
+2026-03-06 15:28:48,479 - INFO - \u2705 Monitoring stopped completely and safely.
+2026-03-06 15:28:49,684 - INFO - Monitoring not active or already stopped.
+2026-03-06 15:28:49,685 - INFO - Monitoring stopped for restoration.
+2026-03-06 15:28:49,687 - INFO - Removed dropped file: payload_dropper.exe
+2026-03-06 15:28:49,688 - WARNING - No backup folder found — nothing to restore.
+2026-03-06 15:28:54,225 - INFO - Honeypot monitoring thread started.
+2026-03-06 15:28:54,225 - INFO - Monitoring started.
+2026-03-06 15:28:54,227 - INFO - \U0001f7e2 Honeypot monitoring started.
+2026-03-06 15:29:05,002 - INFO - File drop (normal) simulation completed.
+2026-03-06 15:29:18,174 - CRITICAL - HONEYPOT ALERT – MEDIUM SEVERITY
+Reason: Suspicious File Drop: New file created in honeypot
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\RANSOM_NOTE.txt
+Risk Score: 51.90 (Medium)
+
+2026-03-06 15:29:36,501 - INFO - Stop signal sent to monitoring thread...
+2026-03-06 15:29:36,506 - INFO - \U0001f6d1 Stop signal received – exiting detection loop.
+2026-03-06 15:29:36,506 - INFO - Honeypot monitoring thread exited.
+2026-03-06 15:29:36,507 - INFO - \u2705 Monitoring stopped completely and safely.
+2026-03-06 15:29:37,974 - INFO - Monitoring not active or already stopped.
+2026-03-06 15:29:37,975 - INFO - Monitoring stopped for restoration.
+2026-03-06 15:29:37,977 - INFO - Removed dropped file: RANSOM_NOTE.txt
+2026-03-06 15:29:37,978 - WARNING - No backup folder found — nothing to restore.
+2026-03-06 15:30:02,984 - INFO - Honeypot monitoring thread started.
+2026-03-06 15:30:02,985 - INFO - Monitoring started.
+2026-03-06 15:30:02,986 - INFO - \U0001f7e2 Honeypot monitoring started.
+2026-03-06 15:30:05,656 - INFO - Data exfiltration simulation: rapidly reading files...
+2026-03-06 15:30:09,264 - INFO - Data exfiltration simulation completed.
+2026-03-06 15:30:53,518 - INFO - Stop signal sent to monitoring thread...
+2026-03-06 15:30:53,571 - INFO - \U0001f6d1 Stop signal received – exiting detection loop.
+2026-03-06 15:30:53,571 - INFO - Honeypot monitoring thread exited.
+2026-03-06 15:30:53,571 - INFO - \u2705 Monitoring stopped completely and safely.
+2026-03-06 15:31:10,149 - INFO - Honeypot monitoring thread started.
+2026-03-06 15:31:10,149 - INFO - Monitoring started.
+2026-03-06 15:31:10,150 - INFO - \U0001f7e2 Honeypot monitoring started.
+2026-03-06 15:31:15,330 - INFO - Data exfiltration simulation: rapidly reading files...
+2026-03-06 15:31:18,942 - INFO - Data exfiltration simulation completed.
+2026-03-06 15:31:40,970 - INFO - File tampering simulation completed.
+2026-03-06 15:31:53,403 - CRITICAL - HONEYPOT ALERT – MEDIUM SEVERITY
+Reason: File Tampering: Content modified without encryption (hash mismatch, normal entropy)
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\document.pdf
+Risk Score: 52.22 (Medium)
+
+2026-03-06 15:32:05,676 - CRITICAL - HONEYPOT ALERT – MEDIUM SEVERITY
+Reason: File Tampering: Content modified without encryption (hash mismatch, normal entropy)
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\image.jpg
+Risk Score: 42.53 (Medium)
+
+2026-03-06 15:32:11,801 - INFO - Ransomware simulation completed.
+2026-03-06 15:32:16,971 - CRITICAL - HONEYPOT ALERT – MEDIUM SEVERITY
+Reason: File Tampering: Content modified without encryption (hash mismatch, normal entropy)
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\photo.jpg
+Risk Score: 0.00 (Medium)
+
+2026-03-06 15:32:28,535 - CRITICAL - HONEYPOT ALERT – MEDIUM SEVERITY
+Reason: File Tampering: Content modified without encryption (hash mismatch, normal entropy)
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\readme.txt
+Risk Score: 0.00 (Medium)
+
+2026-03-06 15:32:35,520 - INFO - Stop signal sent to monitoring thread...
+2026-03-06 15:32:40,373 - CRITICAL - HONEYPOT ALERT – MEDIUM SEVERITY
+Reason: File Tampering: Content modified without encryption (hash mismatch, normal entropy)
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\report.pdf
+Risk Score: 0.00 (Medium)
+
+2026-03-06 15:32:40,390 - INFO - \U0001f6d1 Honeypot monitoring stopped by stop signal.
+2026-03-06 15:32:40,390 - INFO - Honeypot monitoring thread exited.
+2026-03-06 15:32:40,390 - INFO - \u2705 Monitoring stopped completely and safely.
+2026-03-06 15:44:40,122 - INFO - Honeypot monitoring thread started.
+2026-03-06 15:44:40,122 - INFO - Monitoring started.
+2026-03-06 15:44:40,124 - INFO - \U0001f7e2 Honeypot monitoring started.
+2026-03-06 15:44:41,222 - WARNING - No files available for exfiltration simulation.
+2026-03-06 15:45:06,913 - INFO - Stop signal sent to monitoring thread...
+2026-03-06 15:45:06,980 - INFO - \U0001f6d1 Stop signal received – exiting detection loop.
+2026-03-06 15:45:06,981 - INFO - Honeypot monitoring thread exited.
+2026-03-06 15:45:06,981 - INFO - \u2705 Monitoring stopped completely and safely.
+2026-03-06 15:45:07,975 - INFO - Monitoring not active or already stopped.
+2026-03-06 15:45:07,975 - INFO - Monitoring stopped for restoration.
+2026-03-06 15:45:09,989 - INFO - Backup folder cleaned.
+2026-03-06 15:45:10,370 - INFO - Honeypot monitoring thread started.
+2026-03-06 15:45:10,370 - INFO - Monitoring started.
+2026-03-06 15:45:10,375 - INFO - \U0001f7e2 Honeypot monitoring started.
+2026-03-06 15:45:11,990 - INFO - Restored 6 files.
+2026-03-06 15:45:12,594 - INFO - Data exfiltration simulation: targeting document.pdf...
+2026-03-06 15:45:27,600 - INFO - Data exfiltration simulation completed.
+2026-03-06 15:45:48,183 - INFO - Stop signal sent to monitoring thread...
+2026-03-06 15:45:48,201 - INFO - \U0001f6d1 Stop signal received – exiting detection loop.
+2026-03-06 15:45:48,201 - INFO - Honeypot monitoring thread exited.
+2026-03-06 15:45:48,201 - INFO - \u2705 Monitoring stopped completely and safely.
+2026-03-06 15:45:50,279 - INFO - Monitoring not active or already stopped.
+2026-03-06 15:45:50,279 - INFO - Monitoring stopped for restoration.
+2026-03-06 15:45:50,280 - WARNING - No backup folder found — nothing to restore.
+2026-03-06 15:56:00,596 - INFO - Honeypot monitoring thread started.
+2026-03-06 15:56:00,596 - INFO - Monitoring started.
+2026-03-06 15:56:00,597 - INFO - Honeypot monitoring started.
+2026-03-06 15:56:21,532 - INFO - Data exfiltration simulation: targeting document.pdf...
+2026-03-06 15:56:36,537 - INFO - Data exfiltration simulation completed.
+2026-03-06 15:57:45,750 - INFO - Stop signal sent to monitoring thread...
+2026-03-06 15:57:45,809 - INFO - Stop signal received - exiting detection loop.
+2026-03-06 15:57:45,809 - INFO - Honeypot monitoring thread exited.
+2026-03-06 15:57:45,810 - INFO - \u2705 Monitoring stopped completely and safely.
+2026-03-06 15:57:58,885 - INFO - Monitoring not active or already stopped.
+2026-03-06 15:57:58,886 - INFO - Monitoring stopped for restoration.
+2026-03-06 15:57:58,886 - WARNING - No backup folder found — nothing to restore.
+2026-03-06 16:00:19,548 - INFO - Honeypot monitoring thread started.
+2026-03-06 16:00:19,549 - INFO - Monitoring started.
+2026-03-06 16:00:19,550 - INFO - Honeypot monitoring started.
+2026-03-06 16:00:29,335 - INFO - Data exfiltration simulation: targeting document.pdf...
+2026-03-06 16:00:44,340 - INFO - Data exfiltration simulation completed.
+2026-03-06 16:01:02,663 - INFO - File drop (normal) simulation completed.
+2026-03-06 16:01:15,809 - CRITICAL - HONEYPOT ALERT – MEDIUM SEVERITY
+Reason: Suspicious File Drop: New file created in honeypot
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\RANSOM_NOTE.txt
+Risk Score: 51.90 (Medium)
+
+2026-03-06 16:01:23,466 - INFO - Stop signal sent to monitoring thread...
+2026-03-06 16:01:23,555 - INFO - Stop signal received - exiting detection loop.
+2026-03-06 16:01:23,555 - INFO - Honeypot monitoring thread exited.
+2026-03-06 16:01:23,555 - INFO - \u2705 Monitoring stopped completely and safely.
+2026-03-06 16:01:25,016 - INFO - Monitoring not active or already stopped.
+2026-03-06 16:01:25,017 - INFO - Monitoring stopped for restoration.
+2026-03-06 16:01:25,019 - INFO - Removed dropped file: RANSOM_NOTE.txt
+2026-03-06 16:01:25,019 - WARNING - No backup folder found — nothing to restore.
+2026-03-06 16:01:27,488 - INFO - Honeypot monitoring thread started.
+2026-03-06 16:01:27,489 - INFO - Monitoring started.
+2026-03-06 16:01:27,490 - INFO - Honeypot monitoring started.
+2026-03-06 16:01:34,541 - INFO - File tampering simulation completed.
+2026-03-06 16:01:47,515 - CRITICAL - HONEYPOT ALERT – MEDIUM SEVERITY
+Reason: File Tampering: Content modified without encryption
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\document.pdf
+Risk Score: 51.93 (Medium)
+
+2026-03-06 16:01:53,934 - INFO - Stop signal sent to monitoring thread...
+2026-03-06 16:01:58,960 - WARNING - \u26a0\ufe0f Monitoring thread did not exit cleanly!
+2026-03-06 16:01:59,356 - CRITICAL - HONEYPOT ALERT – MEDIUM SEVERITY
+Reason: File Tampering: Content modified without encryption
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\image.jpg
+Risk Score: 46.67 (Medium)
+
+2026-03-06 16:01:59,366 - INFO - Honeypot monitoring stopped by stop signal.
+2026-03-06 16:01:59,366 - INFO - Honeypot monitoring thread exited.
+2026-03-06 16:02:01,018 - INFO - Monitoring not active or already stopped.
+2026-03-06 16:02:01,018 - INFO - Monitoring stopped for restoration.
+2026-03-06 16:02:03,038 - INFO - Backup folder cleaned.
+2026-03-06 16:02:05,040 - INFO - Restored 6 files.
+2026-03-06 16:02:08,293 - INFO - Honeypot monitoring thread started.
+2026-03-06 16:02:08,293 - INFO - Monitoring started.
+2026-03-06 16:02:08,300 - INFO - Honeypot monitoring started.
+2026-03-06 16:02:12,783 - INFO - File drop (malicious .exe) simulation completed.
+2026-03-06 16:02:26,005 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Suspicious File Drop: New file with ransomware extension
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\payload_dropper.exe
+Risk Score: 30.13 (High)
+
+2026-03-06 16:02:40,222 - INFO - Stop signal sent to monitoring thread...
+2026-03-06 16:02:40,281 - INFO - Stop signal received - exiting detection loop.
+2026-03-06 16:02:40,281 - INFO - Honeypot monitoring thread exited.
+2026-03-06 16:02:40,281 - INFO - \u2705 Monitoring stopped completely and safely.
+2026-03-06 16:02:41,188 - INFO - Monitoring not active or already stopped.
+2026-03-06 16:02:41,188 - INFO - Monitoring stopped for restoration.
+2026-03-06 16:02:41,190 - INFO - Removed dropped file: payload_dropper.exe
+2026-03-06 16:02:41,190 - WARNING - No backup folder found — nothing to restore.
+2026-03-06 16:02:43,730 - INFO - Honeypot monitoring thread started.
+2026-03-06 16:02:43,730 - INFO - Monitoring started.
+2026-03-06 16:02:43,731 - INFO - Honeypot monitoring started.
+2026-03-06 16:02:45,620 - INFO - Ransomware simulation completed.
+2026-03-06 16:02:57,776 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Ransomware: File encrypted and renamed with ransomware extension
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\document.pdf.fake
+Risk Score: 69.72 (High)
+
+2026-03-06 16:03:09,884 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Ransomware: File encrypted and renamed with ransomware extension
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\image.jpg.fake
+Risk Score: 69.53 (High)
+
+2026-03-06 16:03:13,643 - INFO - Stop signal sent to monitoring thread...
+2026-03-06 16:03:18,723 - WARNING - \u26a0\ufe0f Monitoring thread did not exit cleanly!
+2026-03-06 16:03:21,748 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Ransomware: File encrypted and renamed with ransomware extension
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\photo.jpg.fake
+Risk Score: 69.51 (High)
+
+2026-03-06 16:03:21,758 - INFO - Honeypot monitoring stopped by stop signal.
+2026-03-06 16:03:21,758 - INFO - Honeypot monitoring thread exited.
+2026-03-06 16:03:26,804 - INFO - Monitoring not active or already stopped.
+2026-03-06 16:03:26,804 - INFO - Monitoring stopped for restoration.
+2026-03-06 16:03:28,823 - INFO - Backup folder cleaned.
+2026-03-06 16:03:30,824 - INFO - Restored 6 files.
+2026-03-06 16:04:53,490 - INFO - Monitoring not active or already stopped.
+2026-03-06 16:04:53,491 - INFO - Monitoring stopped for restoration.
+2026-03-06 16:04:53,491 - WARNING - No backup folder found — nothing to restore.
+2026-03-06 16:13:08,950 - INFO - Honeypot monitoring thread started.
+2026-03-06 16:13:08,950 - INFO - Monitoring started.
+2026-03-06 16:13:08,952 - INFO - Honeypot monitoring started.
+2026-03-06 16:13:11,057 - INFO - Data exfiltration simulation: rapidly reading all files...
+2026-03-06 16:13:13,471 - INFO - Data exfiltration simulation completed. 12 reads.
+2026-03-06 16:27:20,106 - INFO - Honeypot monitoring thread started.
+2026-03-06 16:27:20,106 - INFO - Monitoring started.
+2026-03-06 16:27:20,108 - INFO - Honeypot monitoring started.
+2026-03-06 16:27:24,777 - INFO - Data exfiltration simulation: rapidly reading all files...
+2026-03-06 16:27:27,240 - INFO - Data exfiltration simulation completed. 12 reads.
+2026-03-06 16:27:38,114 - CRITICAL - HONEYPOT ALERT – LOW SEVERITY
+Reason: Data Exfiltration: Rapid file reads (high access frequency without modification)
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\document.pdf
+Risk Score: 52.22 (Medium)
+
+2026-03-06 16:27:51,407 - INFO - Stop signal sent to monitoring thread...
+2026-03-06 16:27:51,495 - INFO - Stop signal received.
+2026-03-06 16:27:51,495 - INFO - Honeypot monitoring thread exited.
+2026-03-06 16:27:51,495 - INFO - \u2705 Monitoring stopped completely and safely.
+2026-03-06 16:27:53,668 - INFO - Monitoring not active or already stopped.
+2026-03-06 16:27:53,669 - INFO - Monitoring stopped for restoration.
+2026-03-06 16:27:53,669 - WARNING - No backup folder found — nothing to restore.
+2026-03-06 16:30:32,879 - INFO - Honeypot monitoring thread started.
+2026-03-06 16:30:32,880 - INFO - Monitoring started.
+2026-03-06 16:30:32,881 - INFO - Honeypot monitoring started.
+2026-03-06 16:30:35,409 - INFO - Ransomware simulation completed.
+2026-03-06 16:30:49,678 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Ransomware: File encrypted and renamed with ransomware extension
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\document.pdf.fake
+Risk Score: 69.76 (High)
+
+2026-03-06 16:31:02,978 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Ransomware: File encrypted and renamed with ransomware extension
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\image.jpg.fake
+Risk Score: 69.49 (High)
+
+2026-03-06 16:31:09,739 - INFO - Stop signal sent to monitoring thread...
+2026-03-06 16:31:14,768 - WARNING - \u26a0\ufe0f Monitoring thread did not exit cleanly!
+2026-03-06 16:31:15,973 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Ransomware: File encrypted and renamed with ransomware extension
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\photo.jpg.fake
+Risk Score: 69.51 (High)
+
+2026-03-06 16:31:15,984 - INFO - Honeypot monitoring stopped by stop signal.
+2026-03-06 16:31:15,984 - INFO - Honeypot monitoring thread exited.
+2026-03-06 16:31:19,066 - INFO - Monitoring not active or already stopped.
+2026-03-06 16:31:19,067 - INFO - Monitoring stopped for restoration.
+2026-03-06 16:31:21,088 - INFO - Backup folder cleaned.
+2026-03-06 16:31:23,089 - INFO - Restored 6 files.
+2026-03-06 16:31:23,713 - INFO - Honeypot monitoring thread started.
+2026-03-06 16:31:23,714 - INFO - Monitoring started.
+2026-03-06 16:31:23,720 - INFO - Honeypot monitoring started.
+2026-03-06 16:31:24,564 - INFO - File tampering simulation completed.
+2026-03-06 16:31:38,102 - CRITICAL - HONEYPOT ALERT – MEDIUM SEVERITY
+Reason: File Tampering: Content modified without encryption
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\document.pdf
+Risk Score: 51.93 (Medium)
+
+2026-03-06 16:31:45,191 - INFO - Stop signal sent to monitoring thread...
+2026-03-06 16:31:50,287 - WARNING - \u26a0\ufe0f Monitoring thread did not exit cleanly!
+2026-03-06 16:31:50,675 - CRITICAL - HONEYPOT ALERT – MEDIUM SEVERITY
+Reason: File Tampering: Content modified without encryption
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\image.jpg
+Risk Score: 46.67 (Medium)
+
+2026-03-06 16:31:50,687 - INFO - Honeypot monitoring stopped by stop signal.
+2026-03-06 16:31:50,687 - INFO - Honeypot monitoring thread exited.
+2026-03-06 16:31:58,111 - INFO - Monitoring not active or already stopped.
+2026-03-06 16:31:58,112 - INFO - Monitoring stopped for restoration.
+2026-03-06 16:32:00,136 - INFO - Backup folder cleaned.
+2026-03-06 16:32:02,137 - INFO - Restored 6 files.
+2026-03-06 16:32:03,092 - INFO - Honeypot monitoring thread started.
+2026-03-06 16:32:03,092 - INFO - Monitoring started.
+2026-03-06 16:32:03,102 - INFO - Honeypot monitoring started.
+2026-03-06 16:32:04,695 - INFO - File drop (normal) simulation completed.
+2026-03-06 16:32:17,180 - CRITICAL - HONEYPOT ALERT – MEDIUM SEVERITY
+Reason: Suspicious File Drop: New file created in honeypot
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\RANSOM_NOTE.txt
+Risk Score: 51.90 (Medium)
+
+2026-03-06 16:32:27,877 - INFO - Stop signal sent to monitoring thread...
+2026-03-06 16:32:27,945 - INFO - Stop signal received.
+2026-03-06 16:32:27,945 - INFO - Honeypot monitoring thread exited.
+2026-03-06 16:32:27,945 - INFO - \u2705 Monitoring stopped completely and safely.
+2026-03-06 16:32:30,410 - INFO - Monitoring not active or already stopped.
+2026-03-06 16:32:30,410 - INFO - Monitoring stopped for restoration.
+2026-03-06 16:32:30,412 - INFO - Removed dropped file: RANSOM_NOTE.txt
+2026-03-06 16:32:30,413 - WARNING - No backup folder found — nothing to restore.
+2026-03-06 16:32:32,786 - INFO - Honeypot monitoring thread started.
+2026-03-06 16:32:32,787 - INFO - Monitoring started.
+2026-03-06 16:32:32,788 - INFO - Honeypot monitoring started.
+2026-03-06 16:32:37,243 - INFO - File drop (malicious .exe) simulation completed.
+2026-03-06 16:32:50,767 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Suspicious File Drop: New file with ransomware extension
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\payload_dropper.exe
+Risk Score: 30.13 (High)
+
+2026-03-06 16:33:09,238 - INFO - Stop signal sent to monitoring thread...
+2026-03-06 16:33:09,282 - INFO - Stop signal received.
+2026-03-06 16:33:09,283 - INFO - Honeypot monitoring thread exited.
+2026-03-06 16:33:09,283 - INFO - \u2705 Monitoring stopped completely and safely.
+2026-03-06 16:33:11,375 - INFO - Monitoring not active or already stopped.
+2026-03-06 16:33:11,375 - INFO - Monitoring stopped for restoration.
+2026-03-06 16:33:11,377 - INFO - Removed dropped file: payload_dropper.exe
+2026-03-06 16:33:11,378 - WARNING - No backup folder found — nothing to restore.
+2026-03-06 16:33:15,909 - INFO - Honeypot monitoring thread started.
+2026-03-06 16:33:15,909 - INFO - Monitoring started.
+2026-03-06 16:33:15,911 - INFO - Honeypot monitoring started.
+2026-03-06 16:33:17,637 - INFO - Data exfiltration simulation: rapidly reading all files...
+2026-03-06 16:33:19,447 - INFO - Data exfiltration simulation completed. 12 reads.
+2026-03-06 16:33:32,248 - CRITICAL - HONEYPOT ALERT – LOW SEVERITY
+Reason: Data Exfiltration: Rapid file reads (high access frequency without modification)
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\document.pdf
+Risk Score: 52.22 (Medium)
+
+2026-03-06 16:33:35,385 - INFO - Stop signal sent to monitoring thread...
+2026-03-06 16:33:35,479 - INFO - Stop signal received.
+2026-03-06 16:33:35,480 - INFO - Honeypot monitoring thread exited.
+2026-03-06 16:33:35,480 - INFO - \u2705 Monitoring stopped completely and safely.
+2026-03-06 18:59:10,622 - INFO - Honeypot monitoring thread started.
+2026-03-06 18:59:10,622 - INFO - Monitoring started.
+2026-03-06 18:59:10,624 - INFO - Honeypot monitoring started.
+2026-03-06 18:59:13,048 - INFO - File drop (malicious .exe) simulation completed.
+2026-03-06 18:59:28,644 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Suspicious File Drop: New file with ransomware extension
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\payload_dropper.exe
+Risk Score: 30.13 (Low)
+
+2026-03-06 18:59:28,646 - INFO - Low risk detected – minimal alert triggered.
+2026-03-06 19:00:19,147 - INFO - Stop signal sent to monitoring thread...
+2026-03-06 19:00:19,226 - INFO - Stop signal received.
+2026-03-06 19:00:19,226 - INFO - Honeypot monitoring thread exited.
+2026-03-06 19:00:19,226 - INFO - \u2705 Monitoring stopped completely and safely.
+2026-03-06 19:00:23,626 - INFO - Monitoring not active or already stopped.
+2026-03-06 19:00:23,627 - INFO - Monitoring stopped for restoration.
+2026-03-06 19:00:23,629 - INFO - Removed dropped file: payload_dropper.exe
+2026-03-06 19:00:23,630 - WARNING - No backup folder found — nothing to restore.
+2026-03-06 19:00:32,120 - INFO - Honeypot monitoring thread started.
+2026-03-06 19:00:32,120 - INFO - Monitoring started.
+2026-03-06 19:00:32,122 - INFO - Honeypot monitoring started.
+2026-03-06 19:00:32,997 - INFO - File drop (normal) simulation completed.
+2026-03-06 19:00:48,097 - CRITICAL - HONEYPOT ALERT – MEDIUM SEVERITY
+Reason: Suspicious File Drop: New file created in honeypot
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\RANSOM_NOTE.txt
+Risk Score: 51.90 (Medium)
+
+2026-03-06 19:01:09,317 - INFO - Stop signal sent to monitoring thread...
+2026-03-06 19:01:09,412 - INFO - Stop signal received.
+2026-03-06 19:01:09,412 - INFO - Honeypot monitoring thread exited.
+2026-03-06 19:01:09,412 - INFO - \u2705 Monitoring stopped completely and safely.
+2026-03-06 19:01:11,583 - INFO - Monitoring not active or already stopped.
+2026-03-06 19:01:11,584 - INFO - Monitoring stopped for restoration.
+2026-03-06 19:01:11,586 - INFO - Removed dropped file: RANSOM_NOTE.txt
+2026-03-06 19:01:11,586 - WARNING - No backup folder found — nothing to restore.
+2026-03-06 19:03:40,298 - INFO - Honeypot monitoring thread started.
+2026-03-06 19:03:40,298 - INFO - Monitoring started.
+2026-03-06 19:03:40,299 - INFO - Honeypot monitoring started.
+2026-03-06 19:03:41,025 - INFO - Ransomware simulation completed.
+2026-03-06 19:03:57,554 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Ransomware: File encrypted and renamed with ransomware extension
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\document.pdf.fake
+Risk Score: 69.69 (Medium)
+
+2026-03-06 19:04:09,089 - INFO - Stop signal sent to monitoring thread...
+2026-03-06 19:04:11,410 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Ransomware: File encrypted and renamed with ransomware extension
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\image.jpg.fake
+Risk Score: 69.56 (Medium)
+
+2026-03-06 19:04:11,413 - INFO - Honeypot monitoring stopped by stop signal.
+2026-03-06 19:04:11,413 - INFO - Honeypot monitoring thread exited.
+2026-03-06 19:04:11,413 - INFO - \u2705 Monitoring stopped completely and safely.
+2026-03-06 19:04:25,880 - INFO - Monitoring not active or already stopped.
+2026-03-06 19:04:25,881 - INFO - Monitoring stopped for restoration.
+2026-03-06 19:04:27,915 - INFO - Backup folder cleaned.
+2026-03-06 19:04:29,916 - INFO - Restored 6 files.
+2026-03-06 19:04:32,019 - INFO - Honeypot monitoring thread started.
+2026-03-06 19:04:32,019 - INFO - Monitoring started.
+2026-03-06 19:04:32,025 - INFO - Honeypot monitoring started.
+2026-03-06 19:04:37,290 - INFO - Ransomware simulation completed.
+2026-03-06 19:04:53,575 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Ransomware: File encrypted and renamed with ransomware extension
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\document.pdf.fake
+Risk Score: 69.72 (Medium)
+
+2026-03-06 19:05:05,397 - INFO - Stop signal sent to monitoring thread...
+2026-03-06 19:05:07,739 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Ransomware: File encrypted and renamed with ransomware extension
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\image.jpg.fake
+Risk Score: 69.53 (Medium)
+
+2026-03-06 19:05:07,743 - INFO - Honeypot monitoring stopped by stop signal.
+2026-03-06 19:05:07,743 - INFO - Honeypot monitoring thread exited.
+2026-03-06 19:05:07,743 - INFO - \u2705 Monitoring stopped completely and safely.
+2026-03-06 19:05:14,285 - INFO - Monitoring not active or already stopped.
+2026-03-06 19:05:14,286 - INFO - Monitoring stopped for restoration.
+2026-03-06 19:05:16,306 - INFO - Backup folder cleaned.
+2026-03-06 19:05:18,307 - INFO - Restored 6 files.
+2026-03-06 19:05:46,001 - INFO - Honeypot monitoring thread started.
+2026-03-06 19:05:46,001 - INFO - Monitoring started.
+2026-03-06 19:05:46,007 - INFO - Honeypot monitoring started.
+2026-03-06 19:05:47,400 - INFO - Ransomware simulation completed.
+2026-03-06 19:06:01,991 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Ransomware: File encrypted and renamed with ransomware extension
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\document.pdf.fake
+Risk Score: 69.74 (Medium)
+
+2026-03-06 19:06:11,920 - INFO - Stop signal sent to monitoring thread...
+2026-03-06 19:06:15,953 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Ransomware: File encrypted and renamed with ransomware extension
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\image.jpg.fake
+Risk Score: 69.54 (Medium)
+
+2026-03-06 19:06:15,956 - INFO - Honeypot monitoring stopped by stop signal.
+2026-03-06 19:06:15,956 - INFO - Honeypot monitoring thread exited.
+2026-03-06 19:06:15,957 - INFO - \u2705 Monitoring stopped completely and safely.
+2026-03-06 19:06:17,180 - INFO - Monitoring not active or already stopped.
+2026-03-06 19:06:17,180 - INFO - Monitoring stopped for restoration.
+2026-03-06 19:06:19,202 - INFO - Backup folder cleaned.
+2026-03-06 19:06:21,203 - INFO - Restored 6 files.
+2026-03-06 19:08:57,928 - INFO - Honeypot monitoring thread started.
+2026-03-06 19:08:57,928 - INFO - Monitoring started.
+2026-03-06 19:08:57,930 - INFO - Honeypot monitoring started.
+2026-03-06 19:09:02,383 - INFO - File tampering simulation completed.
+2026-03-06 19:09:17,121 - CRITICAL - HONEYPOT ALERT – MEDIUM SEVERITY
+Reason: File Tampering: Content modified without encryption
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\document.pdf
+Risk Score: 51.93 (Medium)
+
+2026-03-06 19:09:30,139 - CRITICAL - HONEYPOT ALERT – MEDIUM SEVERITY
+Reason: File Tampering: Content modified without encryption
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\image.jpg
+Risk Score: 46.67 (Medium)
+
+2026-03-06 19:09:43,425 - CRITICAL - HONEYPOT ALERT – MEDIUM SEVERITY
+Reason: File Tampering: Content modified without encryption
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\photo.jpg
+Risk Score: 46.67 (Medium)
+
+2026-03-06 19:09:56,548 - CRITICAL - HONEYPOT ALERT – MEDIUM SEVERITY
+Reason: File Tampering: Content modified without encryption
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\readme.txt
+Risk Score: 51.41 (Medium)
+
+2026-03-06 19:10:03,018 - INFO - Stop signal sent to monitoring thread...
+2026-03-06 19:10:08,035 - WARNING - \u26a0\ufe0f Monitoring thread did not exit cleanly!
+2026-03-06 19:10:09,632 - INFO - Monitoring not active or already stopped.
+2026-03-06 19:10:09,632 - INFO - Monitoring stopped for restoration.
+2026-03-06 19:10:09,634 - CRITICAL - HONEYPOT ALERT – MEDIUM SEVERITY
+Reason: File Tampering: Content modified without encryption
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\report.pdf
+Risk Score: 51.94 (Medium)
+
+2026-03-06 19:10:09,644 - INFO - Honeypot monitoring stopped by stop signal.
+2026-03-06 19:10:09,644 - INFO - Honeypot monitoring thread exited.
+2026-03-06 19:10:11,654 - INFO - Backup folder cleaned.
+2026-03-06 19:10:13,655 - INFO - Restored 6 files.
+2026-03-06 19:10:15,979 - INFO - Honeypot monitoring thread started.
+2026-03-06 19:10:15,979 - INFO - Monitoring started.
+2026-03-06 19:10:15,986 - INFO - Honeypot monitoring started.
+2026-03-06 19:10:17,212 - INFO - File drop (malicious .exe) simulation completed.
+2026-03-06 19:10:31,075 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Suspicious File Drop: New file with ransomware extension
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\payload_dropper.exe
+Risk Score: 30.13 (Low)
+
+2026-03-06 19:10:31,084 - INFO - Low risk detected – minimal alert triggered.
+2026-03-06 19:10:40,901 - INFO - Stop signal sent to monitoring thread...
+2026-03-06 19:10:40,940 - INFO - Stop signal received.
+2026-03-06 19:10:40,940 - INFO - Honeypot monitoring thread exited.
+2026-03-06 19:10:40,940 - INFO - \u2705 Monitoring stopped completely and safely.
+2026-03-06 19:12:18,230 - INFO - Monitoring not active or already stopped.
+2026-03-06 19:12:18,231 - INFO - Monitoring stopped for restoration.
+2026-03-06 19:12:18,232 - INFO - Removed dropped file: payload_dropper.exe
+2026-03-06 19:12:18,233 - WARNING - No backup folder found — nothing to restore.
+2026-03-06 19:12:48,283 - INFO - Honeypot monitoring thread started.
+2026-03-06 19:12:48,283 - INFO - Monitoring started.
+2026-03-06 19:12:48,285 - INFO - Honeypot monitoring started.
+2026-03-06 19:13:07,673 - INFO - Ransomware simulation completed.
+2026-03-06 19:13:21,587 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Ransomware: File encrypted and renamed with ransomware extension
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\document.pdf.fake
+Risk Score: 69.75 (Medium)
+
+2026-03-06 19:13:30,701 - INFO - Stop signal sent to monitoring thread...
+2026-03-06 19:13:34,664 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Ransomware: File encrypted and renamed with ransomware extension
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\image.jpg.fake
+Risk Score: 69.53 (Medium)
+
+2026-03-06 19:13:34,676 - INFO - Honeypot monitoring stopped by stop signal.
+2026-03-06 19:13:34,676 - INFO - Honeypot monitoring thread exited.
+2026-03-06 19:13:34,676 - INFO - \u2705 Monitoring stopped completely and safely.
+2026-03-06 19:13:34,680 - INFO - Honeypot monitoring thread started.
+2026-03-06 19:13:34,680 - INFO - Monitoring started.
+2026-03-06 19:13:34,682 - INFO - Honeypot monitoring started.
+2026-03-06 19:13:36,961 - INFO - Stop signal sent to monitoring thread...
+2026-03-06 19:13:36,996 - INFO - Stop signal received.
+2026-03-06 19:13:36,996 - INFO - Honeypot monitoring thread exited.
+2026-03-06 19:13:36,996 - INFO - \u2705 Monitoring stopped completely and safely.
+2026-03-06 19:13:37,804 - INFO - Monitoring not active or already stopped.
+2026-03-06 19:13:37,804 - INFO - Monitoring stopped for restoration.
+2026-03-06 19:13:39,828 - INFO - Backup folder cleaned.
+2026-03-06 19:13:41,830 - INFO - Restored 6 files.
+2026-03-06 19:15:17,061 - INFO - Honeypot monitoring thread started.
+2026-03-06 19:15:17,062 - INFO - Monitoring started.
+2026-03-06 19:15:17,072 - INFO - Honeypot monitoring started.
+2026-03-06 19:15:30,351 - INFO - Ransomware simulation completed.
+2026-03-06 19:15:44,197 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Ransomware: File encrypted and renamed with ransomware extension
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\document.pdf.fake
+Risk Score: 69.74 (Medium)
+
+2026-03-06 19:15:49,703 - INFO - Stop signal sent to monitoring thread...
+2026-03-06 19:15:54,807 - WARNING - \u26a0\ufe0f Monitoring thread did not exit cleanly!
+2026-03-06 19:15:57,912 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Ransomware: File encrypted and renamed with ransomware extension
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\image.jpg.fake
+Risk Score: 69.57 (Medium)
+
+2026-03-06 19:15:57,926 - INFO - Honeypot monitoring stopped by stop signal.
+2026-03-06 19:15:57,926 - INFO - Honeypot monitoring thread exited.
+2026-03-06 19:21:04,212 - INFO - Monitoring not active or already stopped.
+2026-03-06 19:21:04,212 - INFO - Monitoring stopped for restoration.
+2026-03-06 19:21:06,230 - INFO - Backup folder cleaned.
+2026-03-06 19:21:08,231 - INFO - Restored 6 files.
+2026-03-06 19:21:09,076 - INFO - Honeypot monitoring thread started.
+2026-03-06 19:21:09,076 - INFO - Monitoring started.
+2026-03-06 19:21:09,082 - INFO - Honeypot monitoring started.
+2026-03-06 19:21:09,971 - INFO - Ransomware simulation completed.
+2026-03-06 19:21:23,983 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Ransomware: File encrypted and renamed with ransomware extension
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\document.pdf.fake
+Risk Score: 69.67 (High)
+
+2026-03-06 19:21:32,854 - INFO - Stop signal sent to monitoring thread...
+2026-03-06 19:21:37,170 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Ransomware: File encrypted and renamed with ransomware extension
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\image.jpg.fake
+Risk Score: 69.53 (High)
+
+2026-03-06 19:21:37,181 - INFO - Honeypot monitoring stopped by stop signal.
+2026-03-06 19:21:37,181 - INFO - Honeypot monitoring thread exited.
+2026-03-06 19:21:37,181 - INFO - \u2705 Monitoring stopped completely and safely.
+2026-03-06 19:21:37,183 - INFO - Honeypot monitoring thread started.
+2026-03-06 19:21:37,183 - INFO - Monitoring started.
+2026-03-06 19:21:37,184 - INFO - Honeypot monitoring started.
+2026-03-06 19:21:41,586 - INFO - Stop signal sent to monitoring thread...
+2026-03-06 19:21:41,612 - INFO - Stop signal received.
+2026-03-06 19:21:41,613 - INFO - Honeypot monitoring thread exited.
+2026-03-06 19:21:41,613 - INFO - \u2705 Monitoring stopped completely and safely.
+2026-03-06 19:21:41,613 - INFO - Monitoring stopped for restoration.
+2026-03-06 19:21:43,634 - INFO - Backup folder cleaned.
+2026-03-06 19:21:45,635 - INFO - Restored 6 files.
+2026-03-06 19:25:06,210 - INFO - Monitoring not active or already stopped.
+2026-03-06 19:25:07,800 - INFO - Monitoring not active or already stopped.
+2026-03-06 19:25:07,801 - INFO - Monitoring stopped for restoration.
+2026-03-06 19:25:07,801 - WARNING - No backup folder found — nothing to restore.
+2026-03-06 19:25:14,757 - INFO - Honeypot monitoring thread started.
+2026-03-06 19:25:14,757 - INFO - Monitoring started.
+2026-03-06 19:25:14,763 - INFO - Honeypot monitoring started.
+2026-03-06 19:25:25,978 - INFO - Ransomware simulation completed.
+2026-03-06 19:25:39,778 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Ransomware: File encrypted and renamed with ransomware extension
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\document.pdf.fake
+Risk Score: 69.74 (High)
+
+2026-03-06 19:25:48,508 - INFO - Stop signal sent to monitoring thread...
+2026-03-06 19:25:53,083 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Ransomware: File encrypted and renamed with ransomware extension
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\image.jpg.fake
+Risk Score: 69.57 (High)
+
+2026-03-06 19:25:53,098 - INFO - Honeypot monitoring stopped by stop signal.
+2026-03-06 19:25:53,098 - INFO - Honeypot monitoring thread exited.
+2026-03-06 19:25:53,098 - INFO - \u2705 Monitoring stopped completely and safely.
+2026-03-06 19:25:56,110 - INFO - Monitoring not active or already stopped.
+2026-03-06 19:25:56,110 - INFO - Monitoring stopped for restoration.
+2026-03-06 19:25:58,137 - INFO - Backup folder cleaned.
+2026-03-06 19:26:00,144 - INFO - Restored 6 files.
+2026-03-06 19:30:13,781 - INFO - Honeypot monitoring thread started.
+2026-03-06 19:30:13,781 - INFO - Monitoring started.
+2026-03-06 19:30:13,783 - INFO - Honeypot monitoring started.
+2026-03-06 19:30:16,625 - INFO - Ransomware simulation completed.
+2026-03-06 19:30:31,853 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Ransomware: File encrypted and renamed with ransomware extension
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\document.pdf.fake
+Risk Score: 69.74 (High)
+
+2026-03-06 19:30:45,713 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Ransomware: File encrypted and renamed with ransomware extension
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\image.jpg.fake
+Risk Score: 69.52 (High)
+
+2026-03-06 19:30:47,851 - INFO - Stop signal sent to monitoring thread...
+2026-03-06 19:30:52,933 - WARNING - \u26a0\ufe0f Monitoring thread did not exit cleanly!
+2026-03-06 19:30:59,744 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Ransomware: File encrypted and renamed with ransomware extension
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\photo.jpg.fake
+Risk Score: 69.53 (High)
+
+2026-03-06 19:30:59,755 - INFO - Honeypot monitoring stopped by stop signal.
+2026-03-06 19:30:59,755 - INFO - Honeypot monitoring thread exited.
+2026-03-06 19:34:45,134 - INFO - Honeypot monitoring thread started.
+2026-03-06 19:34:45,134 - INFO - Monitoring started.
+2026-03-06 19:34:45,136 - INFO - Honeypot monitoring started.
+2026-03-06 19:34:46,030 - INFO - Ransomware simulation completed.
+2026-03-06 19:35:17,192 - INFO - Stop signal sent to monitoring thread...
+2026-03-06 19:35:17,201 - INFO - Stop signal received.
+2026-03-06 19:35:17,201 - INFO - Honeypot monitoring thread exited.
+2026-03-06 19:35:17,201 - INFO - \u2705 Monitoring stopped completely and safely.
+2026-03-06 19:35:21,092 - INFO - Monitoring not active or already stopped.
+2026-03-06 19:35:21,092 - INFO - Monitoring stopped for restoration.
+2026-03-06 19:35:23,106 - INFO - Backup folder cleaned.
+2026-03-06 19:35:23,693 - INFO - Honeypot monitoring thread started.
+2026-03-06 19:35:23,693 - INFO - Monitoring started.
+2026-03-06 19:35:23,699 - INFO - Honeypot monitoring started.
+2026-03-06 19:35:25,107 - INFO - Restored 6 files.
+2026-03-06 19:35:26,093 - INFO - Ransomware simulation completed.
+2026-03-06 19:35:40,839 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Ransomware: File encrypted and renamed with ransomware extension
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\document.pdf.fake
+Risk Score: 69.70 (High)
+
+2026-03-06 19:35:54,236 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Ransomware: File encrypted and renamed with ransomware extension
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\image.jpg.fake
+Risk Score: 69.57 (High)
+
+2026-03-06 19:36:01,378 - INFO - Stop signal sent to monitoring thread...
+2026-03-06 19:36:06,557 - WARNING - \u26a0\ufe0f Monitoring thread did not exit cleanly!
+2026-03-06 19:36:07,641 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Ransomware: File encrypted and renamed with ransomware extension
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\photo.jpg.fake
+Risk Score: 69.54 (High)
+
+2026-03-06 19:36:07,666 - INFO - Honeypot monitoring stopped by stop signal.
+2026-03-06 19:36:07,666 - INFO - Honeypot monitoring thread exited.
+2026-03-06 19:36:08,118 - INFO - Monitoring not active or already stopped.
+2026-03-06 19:36:08,118 - INFO - Monitoring stopped for restoration.
+2026-03-06 19:36:10,137 - INFO - Backup folder cleaned.
+2026-03-06 19:36:12,137 - INFO - Restored 6 files.
+2026-03-06 19:37:06,015 - INFO - Honeypot monitoring thread started.
+2026-03-06 19:37:06,015 - INFO - Monitoring started.
+2026-03-06 19:37:06,021 - INFO - Honeypot monitoring started.
+2026-03-06 19:37:08,466 - INFO - Ransomware simulation completed.
+2026-03-06 19:37:23,040 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Ransomware: File encrypted and renamed with ransomware extension
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\document.pdf.fake
+Risk Score: 69.73 (High)
+
+2026-03-06 19:37:31,898 - INFO - Stop signal sent to monitoring thread...
+2026-03-06 19:37:36,166 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Ransomware: File encrypted and renamed with ransomware extension
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\image.jpg.fake
+Risk Score: 69.53 (High)
+
+2026-03-06 19:37:36,190 - INFO - Honeypot monitoring stopped by stop signal.
+2026-03-06 19:37:36,190 - INFO - Honeypot monitoring thread exited.
+2026-03-06 19:37:36,190 - INFO - \u2705 Monitoring stopped completely and safely.
+2026-03-06 19:37:48,336 - INFO - Monitoring not active or already stopped.
+2026-03-06 19:37:48,337 - INFO - Monitoring stopped for restoration.
+2026-03-06 19:37:50,360 - INFO - Backup folder cleaned.
+2026-03-06 19:41:19,608 - INFO - Honeypot monitoring thread started.
+2026-03-06 19:41:19,609 - INFO - Monitoring started.
+2026-03-06 19:41:19,616 - INFO - Honeypot monitoring started.
+2026-03-06 19:41:21,649 - INFO - Stop signal sent to monitoring thread...
+2026-03-06 19:41:21,729 - INFO - Stop signal received.
+2026-03-06 19:41:21,730 - INFO - Honeypot monitoring thread exited.
+2026-03-06 19:41:21,730 - INFO - \u2705 Monitoring stopped completely and safely.
+2026-03-06 19:46:05,697 - INFO - Honeypot monitoring thread started.
+2026-03-06 19:46:05,697 - INFO - Monitoring started.
+2026-03-06 19:46:05,698 - INFO - Honeypot monitoring started.
+2026-03-06 19:46:24,001 - INFO - Stop signal sent to monitoring thread...
+2026-03-06 19:46:24,091 - INFO - Stop signal received.
+2026-03-06 19:46:24,092 - INFO - Honeypot monitoring thread exited.
+2026-03-06 19:46:24,092 - INFO - \u2705 Monitoring stopped completely and safely.
+2026-03-06 19:47:46,979 - INFO - Honeypot monitoring thread started.
+2026-03-06 19:47:46,980 - INFO - Monitoring started.
+2026-03-06 19:47:46,981 - INFO - Honeypot monitoring started.
+2026-03-06 19:49:00,525 - INFO - Stop signal sent to monitoring thread...
+2026-03-06 19:49:00,548 - INFO - Stop signal received.
+2026-03-06 19:49:00,548 - INFO - Honeypot monitoring thread exited.
+2026-03-06 19:49:00,549 - INFO - \u2705 Monitoring stopped completely and safely.
+2026-03-06 19:49:19,538 - INFO - Honeypot monitoring thread started.
+2026-03-06 19:49:19,538 - INFO - Monitoring started.
+2026-03-06 19:49:19,540 - INFO - Honeypot monitoring started.
+2026-03-06 19:50:05,288 - INFO - Honeypot monitoring thread started.
+2026-03-06 19:50:05,288 - INFO - Monitoring started.
+2026-03-06 19:50:05,290 - INFO - Honeypot monitoring started.
+2026-03-06 19:50:08,301 - INFO - Ransomware simulation completed.
+2026-03-06 19:50:22,772 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Ransomware: File encrypted and renamed with ransomware extension
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\document.pdf.fake
+Risk Score: 69.70 (High)
+
+2026-03-06 19:50:29,085 - INFO - Stop signal sent to monitoring thread...
+2026-03-06 19:50:34,161 - WARNING - \u26a0\ufe0f Monitoring thread did not exit cleanly!
+2026-03-06 19:50:36,330 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Ransomware: File encrypted and renamed with ransomware extension
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\image.jpg.fake
+Risk Score: 69.54 (High)
+
+2026-03-06 19:50:36,361 - INFO - Honeypot monitoring stopped by stop signal.
+2026-03-06 19:50:36,361 - INFO - Honeypot monitoring thread exited.
+2026-03-06 19:50:36,548 - INFO - Monitoring not active or already stopped.
+2026-03-06 19:50:36,548 - INFO - Monitoring stopped for restoration.
+2026-03-06 19:50:38,568 - INFO - Backup folder cleaned.
+2026-03-06 19:54:52,483 - INFO - Honeypot monitoring thread started.
+2026-03-06 19:54:52,483 - INFO - Monitoring started.
+2026-03-06 19:54:52,485 - INFO - Honeypot monitoring started.
+2026-03-06 19:54:53,142 - INFO - Ransomware simulation completed.
+2026-03-06 19:55:10,367 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Ransomware: File encrypted and renamed with ransomware extension
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\document.pdf.fake
+Risk Score: 69.73 (High)
+
+2026-03-06 19:55:14,039 - INFO - \U0001f4e7 Email sent successfully.
+2026-03-06 19:55:28,778 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Ransomware: File encrypted and renamed with ransomware extension
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\image.jpg.fake
+Risk Score: 69.54 (High)
+
+2026-03-06 19:55:32,092 - INFO - \U0001f4e7 Email sent successfully.
+2026-03-06 19:55:46,775 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Ransomware: File encrypted and renamed with ransomware extension
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\photo.jpg.fake
+Risk Score: 69.56 (High)
+
+2026-03-06 19:55:49,612 - INFO - \U0001f4e7 Email sent successfully.
+2026-03-06 19:55:52,059 - INFO - Stop signal sent to monitoring thread...
+2026-03-06 19:55:57,126 - WARNING - \u26a0\ufe0f Monitoring thread did not exit cleanly!
+2026-03-06 19:56:05,932 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Ransomware: File encrypted and renamed with ransomware extension
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\readme.txt.fake
+Risk Score: 69.73 (High)
+
+2026-03-06 19:56:08,787 - INFO - \U0001f4e7 Email sent successfully.
+2026-03-06 19:56:08,789 - INFO - Honeypot monitoring stopped by stop signal.
+2026-03-06 19:56:08,789 - INFO - Honeypot monitoring thread exited.
+2026-03-06 19:56:23,528 - INFO - Monitoring not active or already stopped.
+2026-03-06 19:56:23,529 - INFO - Monitoring stopped for restoration.
+2026-03-06 19:56:25,552 - INFO - Backup folder cleaned.
+2026-03-06 19:56:27,553 - INFO - Restored 6 files.
+2026-03-06 19:58:11,461 - INFO - Honeypot monitoring thread started.
+2026-03-06 19:58:11,461 - INFO - Monitoring started.
+2026-03-06 19:58:11,463 - INFO - Honeypot monitoring started.
+2026-03-06 19:58:12,858 - INFO - Ransomware simulation completed.
+2026-03-06 19:58:28,156 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Ransomware: File encrypted and renamed with ransomware extension
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\document.pdf.fake
+Risk Score: 69.73 (High)
+
+2026-03-06 19:58:31,301 - INFO - \U0001f4e7 Email sent successfully.
+2026-03-06 19:58:31,525 - INFO - Stop signal sent to monitoring thread...
+2026-03-06 19:58:36,652 - WARNING - \u26a0\ufe0f Monitoring thread did not exit cleanly!
+2026-03-06 19:58:41,740 - INFO - Monitoring not active or already stopped.
+2026-03-06 19:58:41,741 - INFO - Monitoring stopped for restoration.
+2026-03-06 19:58:45,333 - INFO - Backup folder cleaned.
+2026-03-06 19:58:45,772 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Ransomware: File encrypted and renamed with ransomware extension
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\image.jpg.fake
+Risk Score: 0.00 (Low)
+
+2026-03-06 19:58:45,800 - INFO - Low risk detected – minimal alert triggered.
+2026-03-06 19:58:45,802 - INFO - Honeypot monitoring stopped by stop signal.
+2026-03-06 19:58:45,802 - INFO - Honeypot monitoring thread exited.
+2026-03-06 19:58:47,335 - INFO - Restored 6 files.
+2026-03-06 20:06:25,178 - INFO - Honeypot monitoring thread started.
+2026-03-06 20:06:25,179 - INFO - Monitoring started.
+2026-03-06 20:06:25,180 - INFO - Honeypot monitoring started.
+2026-03-06 20:06:27,848 - INFO - Ransomware simulation completed.
+2026-03-06 20:06:44,437 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Ransomware: File encrypted and renamed with ransomware extension
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\document.pdf.fake
+Risk Score: 69.76 (High)
+
+2026-03-06 20:06:47,827 - INFO - \U0001f4e7 Email sent successfully.
+2026-03-06 20:07:03,120 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Ransomware: File encrypted and renamed with ransomware extension
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\image.jpg.fake
+Risk Score: 69.49 (High)
+
+2026-03-06 20:07:18,518 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Ransomware: File encrypted and renamed with ransomware extension
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\photo.jpg.fake
+Risk Score: 69.50 (High)
+
+2026-03-06 20:07:27,475 - INFO - Stop signal sent to monitoring thread...
+2026-03-06 20:07:32,494 - WARNING - \u26a0\ufe0f Monitoring thread did not exit cleanly!
+2026-03-06 20:07:33,999 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Ransomware: File encrypted and renamed with ransomware extension
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\readme.txt.fake
+Risk Score: 69.74 (High)
+
+2026-03-06 20:07:34,598 - INFO - Monitoring not active or already stopped.
+2026-03-06 20:07:34,598 - INFO - Monitoring stopped for restoration.
+2026-03-06 20:07:36,615 - INFO - Backup folder cleaned.
+2026-03-06 20:07:37,103 - INFO - \U0001f4e7 Email sent successfully.
+2026-03-06 20:07:37,104 - INFO - Honeypot monitoring stopped by stop signal.
+2026-03-06 20:07:37,105 - INFO - Honeypot monitoring thread exited.
+2026-03-06 20:07:38,616 - INFO - Restored 6 files.
+2026-03-06 20:07:39,230 - INFO - Honeypot monitoring thread started.
+2026-03-06 20:07:39,230 - INFO - Monitoring started.
+2026-03-06 20:07:39,236 - INFO - Honeypot monitoring started.
+2026-03-06 20:07:55,091 - INFO - File tampering simulation completed.
+2026-03-06 20:08:10,533 - CRITICAL - HONEYPOT ALERT – MEDIUM SEVERITY
+Reason: File Tampering: Content modified without encryption
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\document.pdf
+Risk Score: 51.93 (Medium)
+
+2026-03-06 20:08:13,392 - INFO - \U0001f4e7 Email sent successfully.
+2026-03-06 20:08:21,864 - INFO - Stop signal sent to monitoring thread...
+2026-03-06 20:08:26,936 - WARNING - \u26a0\ufe0f Monitoring thread did not exit cleanly!
+2026-03-06 20:08:28,660 - CRITICAL - HONEYPOT ALERT – MEDIUM SEVERITY
+Reason: File Tampering: Content modified without encryption
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\image.jpg
+Risk Score: 46.67 (Medium)
+
+2026-03-06 20:08:31,910 - INFO - \U0001f4e7 Email sent successfully.
+2026-03-06 20:08:31,914 - INFO - Honeypot monitoring stopped by stop signal.
+2026-03-06 20:08:31,914 - INFO - Honeypot monitoring thread exited.
+2026-03-06 20:08:33,909 - INFO - Monitoring not active or already stopped.
+2026-03-06 20:08:33,909 - INFO - Monitoring stopped for restoration.
+2026-03-06 20:08:35,932 - INFO - Backup folder cleaned.
+2026-03-06 20:08:37,933 - INFO - Restored 6 files.
+2026-03-06 20:08:40,533 - INFO - Honeypot monitoring thread started.
+2026-03-06 20:08:40,533 - INFO - Monitoring started.
+2026-03-06 20:08:40,540 - INFO - Honeypot monitoring started.
+2026-03-06 20:08:42,468 - INFO - File drop (normal) simulation completed.
+2026-03-06 20:08:57,669 - CRITICAL - HONEYPOT ALERT – MEDIUM SEVERITY
+Reason: Suspicious File Drop: New file created in honeypot
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\RANSOM_NOTE.txt
+Risk Score: 51.90 (Medium)
+
+2026-03-06 20:09:00,732 - INFO - \U0001f4e7 Email sent successfully.
+2026-03-06 20:09:12,000 - INFO - Stop signal sent to monitoring thread...
+2026-03-06 20:09:12,097 - INFO - Stop signal received.
+2026-03-06 20:09:12,097 - INFO - Honeypot monitoring thread exited.
+2026-03-06 20:09:12,097 - INFO - \u2705 Monitoring stopped completely and safely.
+2026-03-06 20:09:29,497 - INFO - Monitoring not active or already stopped.
+2026-03-06 20:09:29,498 - INFO - Monitoring stopped for restoration.
+2026-03-06 20:09:29,500 - INFO - Removed dropped file: RANSOM_NOTE.txt
+2026-03-06 20:09:29,500 - WARNING - No backup folder found — nothing to restore.
+2026-03-06 20:09:42,747 - INFO - Honeypot monitoring thread started.
+2026-03-06 20:09:42,748 - INFO - Monitoring started.
+2026-03-06 20:09:42,749 - INFO - Honeypot monitoring started.
+2026-03-06 20:09:44,290 - INFO - File drop (malicious .exe) simulation completed.
+2026-03-06 20:09:59,805 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Suspicious File Drop: New file with ransomware extension
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\payload_dropper.exe
+Risk Score: 30.13 (Low)
+
+2026-03-06 20:09:59,838 - INFO - Low risk detected – minimal alert triggered.
+2026-03-06 20:10:08,098 - INFO - Stop signal sent to monitoring thread...
+2026-03-06 20:10:08,183 - INFO - Stop signal received.
+2026-03-06 20:10:08,183 - INFO - Honeypot monitoring thread exited.
+2026-03-06 20:10:08,183 - INFO - \u2705 Monitoring stopped completely and safely.
+2026-03-06 20:10:11,971 - INFO - Monitoring not active or already stopped.
+2026-03-06 20:10:11,971 - INFO - Monitoring stopped for restoration.
+2026-03-06 20:10:11,973 - INFO - Removed dropped file: payload_dropper.exe
+2026-03-06 20:10:11,974 - WARNING - No backup folder found — nothing to restore.
+2026-03-06 20:10:13,453 - INFO - Honeypot monitoring thread started.
+2026-03-06 20:10:13,453 - INFO - Monitoring started.
+2026-03-06 20:10:13,454 - INFO - Honeypot monitoring started.
+2026-03-06 20:10:14,413 - INFO - Data exfiltration simulation: rapidly reading all files...
+2026-03-06 20:10:16,845 - INFO - Data exfiltration simulation completed. 12 reads.
+2026-03-06 20:10:30,952 - CRITICAL - HONEYPOT ALERT – LOW SEVERITY
+Reason: Data Exfiltration: Rapid file reads (high access frequency without modification)
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\document.pdf
+Risk Score: 52.22 (Medium)
+
+2026-03-06 20:10:33,778 - INFO - \U0001f4e7 Email sent successfully.
+2026-03-06 20:10:44,729 - INFO - Stop signal sent to monitoring thread...
+2026-03-06 20:10:44,733 - INFO - Stop signal received.
+2026-03-06 20:10:44,733 - INFO - Honeypot monitoring thread exited.
+2026-03-06 20:10:44,733 - INFO - \u2705 Monitoring stopped completely and safely.
+2026-03-06 20:10:51,728 - INFO - Monitoring not active or already stopped.
+2026-03-06 20:10:51,729 - INFO - Monitoring stopped for restoration.
+2026-03-06 20:10:51,729 - WARNING - No backup folder found — nothing to restore.
+2026-03-06 20:12:23,692 - INFO - Monitoring not active or already stopped.
+2026-03-06 20:12:23,692 - INFO - Monitoring stopped for restoration.
+2026-03-06 20:12:23,693 - WARNING - No backup folder found — nothing to restore.
+2026-03-06 20:15:50,272 - INFO - Honeypot monitoring thread started.
+2026-03-06 20:15:50,272 - INFO - Monitoring started.
+2026-03-06 20:15:50,273 - INFO - Honeypot monitoring started.
+2026-03-06 20:15:54,399 - INFO - Data exfiltration simulation: rapidly reading all files...
+2026-03-06 20:15:56,208 - INFO - Data exfiltration simulation completed. 12 reads.
+2026-03-06 20:16:12,037 - CRITICAL - HONEYPOT ALERT – LOW SEVERITY
+Reason: Data Exfiltration: Rapid file reads (high access frequency without modification)
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\document.pdf
+Risk Score: 52.22 (Medium)
+
+2026-03-06 20:16:14,354 - INFO - Stop signal sent to monitoring thread...
+2026-03-06 20:16:15,270 - INFO - \U0001f4e7 Email sent successfully.
+2026-03-06 20:16:15,271 - INFO - Honeypot monitoring stopped by stop signal.
+2026-03-06 20:16:15,271 - INFO - Honeypot monitoring thread exited.
+2026-03-06 20:16:15,271 - INFO - \u2705 Monitoring stopped completely and safely.
+2026-03-06 20:16:17,755 - INFO - Monitoring not active or already stopped.
+2026-03-06 20:16:17,756 - INFO - Monitoring stopped for restoration.
+2026-03-06 20:16:17,756 - WARNING - No backup folder found — nothing to restore.
+2026-03-06 20:17:36,753 - INFO - Honeypot monitoring thread started.
+2026-03-06 20:17:36,753 - INFO - Monitoring started.
+2026-03-06 20:17:36,755 - INFO - Honeypot monitoring started.
+2026-03-06 20:17:42,696 - INFO - Ransomware simulation completed.
+2026-03-06 20:18:01,538 - CRITICAL - HONEYPOT ALERT – LOW SEVERITY
+Reason: Ransomware: File encrypted and renamed with ransomware extension
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\document.pdf.fake
+Risk Score: 69.76 (High)
+
+2026-03-06 20:18:04,701 - INFO - \U0001f4e7 Email sent successfully.
+2026-03-06 20:18:15,211 - INFO - Stop signal sent to monitoring thread...
+2026-03-06 20:18:17,393 - CRITICAL - HONEYPOT ALERT – LOW SEVERITY
+Reason: Ransomware: File encrypted and renamed with ransomware extension
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\image.jpg.fake
+Risk Score: 69.57 (High)
+
+2026-03-06 20:18:20,219 - WARNING - \u26a0\ufe0f Monitoring thread did not exit cleanly!
+2026-03-06 20:18:20,606 - INFO - \U0001f4e7 Email sent successfully.
+2026-03-06 20:18:20,609 - INFO - Honeypot monitoring stopped by stop signal.
+2026-03-06 20:18:20,609 - INFO - Honeypot monitoring thread exited.
+2026-03-06 20:18:26,288 - INFO - Monitoring not active or already stopped.
+2026-03-06 20:18:26,288 - INFO - Monitoring stopped for restoration.
+2026-03-06 20:18:28,305 - INFO - Backup folder cleaned.
+2026-03-06 20:18:30,306 - INFO - Restored 6 files.
+2026-03-06 20:23:37,332 - INFO - Honeypot monitoring thread started.
+2026-03-06 20:23:37,332 - INFO - Monitoring started.
+2026-03-06 20:23:37,338 - INFO - Honeypot monitoring started.
+2026-03-06 20:24:07,457 - INFO - Ransomware simulation completed.
+2026-03-06 20:24:25,423 - CRITICAL - HONEYPOT ALERT – LOW SEVERITY
+Reason: Ransomware: File encrypted and renamed with ransomware extension
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\document.pdf.fake
+Risk Score: 69.73 (High)
+
+2026-03-06 20:24:28,403 - INFO - \U0001f4e7 Email sent successfully.
+2026-03-06 20:24:40,061 - INFO - Stop signal sent to monitoring thread...
+2026-03-06 20:24:42,006 - CRITICAL - HONEYPOT ALERT – LOW SEVERITY
+Reason: Ransomware: File encrypted and renamed with ransomware extension
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\image.jpg.fake
+Risk Score: 69.53 (High)
+
+2026-03-06 20:24:44,948 - INFO - \U0001f4e7 Email sent successfully.
+2026-03-06 20:24:44,951 - INFO - Honeypot monitoring stopped by stop signal.
+2026-03-06 20:24:44,951 - INFO - Honeypot monitoring thread exited.
+2026-03-06 20:24:44,951 - INFO - \u2705 Monitoring stopped completely and safely.
+2026-03-06 20:24:46,847 - INFO - Monitoring not active or already stopped.
+2026-03-06 20:24:46,847 - INFO - Monitoring stopped for restoration.
+2026-03-06 20:24:48,869 - INFO - Backup folder cleaned.
+2026-03-06 20:24:50,873 - INFO - Restored 6 files.
+2026-03-06 20:25:03,953 - INFO - Honeypot monitoring thread started.
+2026-03-06 20:25:03,953 - INFO - Monitoring started.
+2026-03-06 20:25:03,958 - INFO - Honeypot monitoring started.
+2026-03-06 20:25:06,239 - INFO - File tampering simulation completed.
+2026-03-06 20:25:21,017 - CRITICAL - HONEYPOT ALERT – LOW SEVERITY
+Reason: File Tampering: Content modified without encryption
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\document.pdf
+Risk Score: 51.93 (Medium)
+
+2026-03-06 20:25:24,097 - INFO - \U0001f4e7 Email sent successfully.
+2026-03-06 20:25:33,827 - INFO - Stop signal sent to monitoring thread...
+2026-03-06 20:25:37,567 - CRITICAL - HONEYPOT ALERT – LOW SEVERITY
+Reason: File Tampering: Content modified without encryption
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\image.jpg
+Risk Score: 46.67 (Medium)
+
+2026-03-06 20:25:38,833 - WARNING - \u26a0\ufe0f Monitoring thread did not exit cleanly!
+2026-03-06 20:25:39,782 - INFO - Monitoring not active or already stopped.
+2026-03-06 20:25:39,783 - INFO - Monitoring stopped for restoration.
+2026-03-06 20:25:40,431 - INFO - \U0001f4e7 Email sent successfully.
+2026-03-06 20:25:40,434 - INFO - Honeypot monitoring stopped by stop signal.
+2026-03-06 20:25:40,434 - INFO - Honeypot monitoring thread exited.
+2026-03-06 20:25:41,799 - INFO - Backup folder cleaned.
+2026-03-06 20:25:43,800 - INFO - Restored 6 files.
+2026-03-06 20:25:46,788 - INFO - Honeypot monitoring thread started.
+2026-03-06 20:25:46,788 - INFO - Monitoring started.
+2026-03-06 20:25:46,793 - INFO - Honeypot monitoring started.
+2026-03-06 20:25:47,652 - INFO - File drop (normal) simulation completed.
+2026-03-06 20:26:01,333 - CRITICAL - HONEYPOT ALERT – LOW SEVERITY
+Reason: Suspicious File Drop: New file created in honeypot
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\RANSOM_NOTE.txt
+Risk Score: 51.90 (Medium)
+
+2026-03-06 20:26:04,220 - INFO - \U0001f4e7 Email sent successfully.
+2026-03-06 20:26:16,401 - INFO - Stop signal sent to monitoring thread...
+2026-03-06 20:26:16,480 - INFO - Stop signal received.
+2026-03-06 20:26:16,480 - INFO - Honeypot monitoring thread exited.
+2026-03-06 20:26:16,481 - INFO - \u2705 Monitoring stopped completely and safely.
+2026-03-06 20:26:17,827 - INFO - Monitoring not active or already stopped.
+2026-03-06 20:26:17,827 - INFO - Monitoring stopped for restoration.
+2026-03-06 20:26:17,829 - INFO - Removed dropped file: RANSOM_NOTE.txt
+2026-03-06 20:26:17,830 - WARNING - No backup folder found — nothing to restore.
+2026-03-06 20:26:22,130 - INFO - Honeypot monitoring thread started.
+2026-03-06 20:26:22,130 - INFO - Monitoring started.
+2026-03-06 20:26:22,131 - INFO - Honeypot monitoring started.
+2026-03-06 20:26:22,837 - INFO - File drop (malicious .exe) simulation completed.
+2026-03-06 20:26:36,336 - CRITICAL - HONEYPOT ALERT – LOW SEVERITY
+Reason: Suspicious File Drop: New file with ransomware extension
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\payload_dropper.exe
+Risk Score: 30.13 (Low)
+
+2026-03-06 20:26:36,367 - INFO - Low risk detected – minimal alert triggered.
+2026-03-06 20:26:53,835 - INFO - Stop signal sent to monitoring thread...
+2026-03-06 20:26:53,858 - INFO - Stop signal received.
+2026-03-06 20:26:53,858 - INFO - Honeypot monitoring thread exited.
+2026-03-06 20:26:53,858 - INFO - \u2705 Monitoring stopped completely and safely.
+2026-03-06 20:26:56,645 - INFO - Monitoring not active or already stopped.
+2026-03-06 20:26:56,645 - INFO - Monitoring stopped for restoration.
+2026-03-06 20:26:56,647 - INFO - Removed dropped file: payload_dropper.exe
+2026-03-06 20:26:56,648 - WARNING - No backup folder found — nothing to restore.
+2026-03-06 20:27:00,271 - INFO - Honeypot monitoring thread started.
+2026-03-06 20:27:00,271 - INFO - Monitoring started.
+2026-03-06 20:27:00,272 - INFO - Honeypot monitoring started.
+2026-03-06 20:27:01,448 - INFO - Data exfiltration simulation: rapidly reading all files...
+2026-03-06 20:27:03,635 - INFO - Data exfiltration simulation completed. 12 reads.
+2026-03-06 20:27:14,523 - CRITICAL - HONEYPOT ALERT – LOW SEVERITY
+Reason: Data Exfiltration: Rapid file reads (high access frequency without modification)
+File: c:\Users\tanve.PREDATOR\OneDrive\Desktop\ransomware_honeypot_organized\honeypot\document.pdf
+Risk Score: 52.22 (Medium)
+
+2026-03-06 20:27:17,536 - INFO - \U0001f4e7 Email sent successfully.
+2026-03-06 20:27:30,050 - INFO - Stop signal sent to monitoring thread...
+2026-03-06 20:27:30,102 - INFO - Stop signal received.
+2026-03-06 20:27:30,102 - INFO - Honeypot monitoring thread exited.
+2026-03-06 20:27:30,103 - INFO - \u2705 Monitoring stopped completely and safely.
+2026-03-06 20:27:32,228 - INFO - Monitoring not active or already stopped.
+2026-03-06 20:27:32,228 - INFO - Monitoring stopped for restoration.
+2026-03-06 20:27:32,229 - WARNING - No backup folder found — nothing to restore.
+2026-03-06 20:30:32,120 - INFO - Monitoring not active or already stopped.
+2026-03-06 20:30:32,120 - INFO - Monitoring stopped for restoration.
+2026-03-06 20:30:32,121 - WARNING - No backup folder found — nothing to restore.
+2026-07-28 15:17:33,480 - INFO - Honeypot monitoring thread started.
+2026-07-28 15:17:33,480 - INFO - Monitoring started.
+2026-07-28 15:17:33,513 - INFO - Honeypot monitoring started.
+2026-07-28 15:17:39,290 - INFO - Ransomware simulation completed.
+2026-07-28 15:17:56,232 - CRITICAL - HONEYPOT ALERT – LOW SEVERITY
+Reason: Ransomware: File encrypted and renamed with ransomware extension
+File: C:\Users\tanve\OneDrive\Desktop\BE major project\honeypot\document.pdf.fake
+Risk Score: 69.75 (High)
+
+2026-07-28 15:18:06,104 - INFO - Stop signal sent to monitoring thread...
+2026-07-28 15:18:11,125 - WARNING - \u26a0\ufe0f Monitoring thread did not exit cleanly!
+2026-07-28 15:18:13,025 - INFO - Monitoring not active or already stopped.
+2026-07-28 15:18:13,025 - INFO - Monitoring stopped for restoration.
+2026-07-28 15:18:13,329 - CRITICAL - HONEYPOT ALERT – LOW SEVERITY
+Reason: Ransomware: File encrypted and renamed with ransomware extension
+File: C:\Users\tanve\OneDrive\Desktop\BE major project\honeypot\image.jpg.fake
+Risk Score: 69.52 (High)
+
+2026-07-28 15:18:13,380 - INFO - Honeypot monitoring stopped by stop signal.
+2026-07-28 15:18:13,380 - INFO - Honeypot monitoring thread exited.
+2026-07-28 15:18:15,337 - INFO - Backup folder cleaned.
+2026-07-28 15:18:17,338 - INFO - Restored 6 files.

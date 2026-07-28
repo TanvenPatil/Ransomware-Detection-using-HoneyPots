@@ -1,0 +1,56 @@
+2026-02-15 19:47:21,324 - INFO - Honeypot monitoring thread started.
+2026-02-15 19:47:21,324 - INFO - Monitoring started.
+2026-02-15 19:47:21,325 - INFO - \U0001f7e2 Honeypot monitoring started.
+2026-02-15 19:47:28,981 - INFO - \u2705 Fake ransomware attack completed.
+2026-02-15 19:47:38,903 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Suspicious File Drop: New file created in honeypot
+File: C:\Users\snano\OneDrive\Desktop\ransomware_honeypot_tkinter\honeypot\document.pdf.fake
+Risk Score: 50.52 (Medium)
+
+2026-02-15 19:47:50,186 - INFO - Stop signal sent to monitoring thread...
+2026-02-15 19:47:50,782 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Suspicious File Drop: New file created in honeypot
+File: C:\Users\snano\OneDrive\Desktop\ransomware_honeypot_tkinter\honeypot\image.jpg.fake
+Risk Score: 27.32 (Low)
+
+2026-02-15 19:47:51,873 - INFO - Low risk detected – minimal alert triggered.
+2026-02-15 19:47:55,366 - WARNING - \u26a0\ufe0f Monitoring thread did not exit cleanly!
+2026-02-15 19:47:55,975 - INFO - Honeypot monitoring thread started.
+2026-02-15 19:47:55,975 - INFO - Monitoring started.
+2026-02-15 19:47:56,127 - INFO - Stop signal sent to monitoring thread...
+2026-02-15 19:47:56,197 - INFO - \U0001f7e2 Honeypot monitoring started.
+2026-02-15 19:47:56,198 - INFO - \U0001f6d1 Honeypot monitoring stopped by stop signal.
+2026-02-15 19:47:56,198 - INFO - Honeypot monitoring thread exited.
+2026-02-15 19:47:56,198 - INFO - \u2705 Monitoring stopped completely and safely.
+2026-02-15 19:48:01,424 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Suspicious File Drop: New file created in honeypot
+File: C:\Users\snano\OneDrive\Desktop\ransomware_honeypot_tkinter\honeypot\photo.jpg.fake
+Risk Score: 27.32 (Low)
+
+2026-02-15 19:48:02,731 - INFO - Low risk detected – minimal alert triggered.
+2026-02-15 19:48:11,932 - CRITICAL - HONEYPOT ALERT – HIGH SEVERITY
+Reason: Suspicious File Drop: New file created in honeypot
+File: C:\Users\snano\OneDrive\Desktop\ransomware_honeypot_tkinter\honeypot\readme.txt.fake
+Risk Score: 46.79 (Medium)
+
+2026-02-15 19:48:38,674 - INFO - Honeypot monitoring thread started.
+2026-02-15 19:48:38,674 - INFO - Monitoring started.
+2026-02-15 19:48:38,676 - INFO - \U0001f7e2 Honeypot monitoring started.
+2026-02-15 19:48:39,675 - INFO - Stop signal sent to monitoring thread...
+2026-02-15 19:48:39,681 - INFO - \U0001f6d1 Stop signal received – exiting detection loop.
+2026-02-15 19:48:39,681 - INFO - Honeypot monitoring thread exited.
+2026-02-15 19:48:39,681 - INFO - \u2705 Monitoring stopped completely and safely.
+2026-02-16 20:52:10,355 - INFO - Honeypot monitoring thread started.
+2026-02-16 20:52:10,355 - INFO - Monitoring started.
+2026-02-16 20:52:10,367 - INFO - \U0001f7e2 Honeypot monitoring started.
+2026-02-16 20:52:11,366 - INFO - Stop signal sent to monitoring thread...
+2026-02-16 20:52:11,371 - INFO - \U0001f6d1 Stop signal received – exiting detection loop.
+2026-02-16 20:52:11,371 - INFO - Honeypot monitoring thread exited.
+2026-02-16 20:52:11,372 - INFO - \u2705 Monitoring stopped completely and safely.
+2026-02-16 20:54:01,319 - INFO - Honeypot monitoring thread started.
+2026-02-16 20:54:01,319 - INFO - Monitoring started.
+2026-02-16 20:54:01,320 - INFO - \U0001f7e2 Honeypot monitoring started.
+2026-02-16 20:54:02,321 - INFO - Stop signal sent to monitoring thread...
+2026-02-16 20:54:02,326 - INFO - \U0001f6d1 Stop signal received – exiting detection loop.
+2026-02-16 20:54:02,326 - INFO - Honeypot monitoring thread exited.
+2026-02-16 20:54:02,326 - INFO - \u2705 Monitoring stopped completely and safely.

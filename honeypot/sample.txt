@@ -1,0 +1,9 @@
+This is a fake document for the honeypot.
+It looks like a real text file but is only used for ransomware detection.
+You can add more lines or random content here.
+
+
+--- FILE TAMPERED ---
+Your files have been accessed and modified.
+This is a honeypot test of File Tampering detection.
+--- END TAMPER MARKER ---

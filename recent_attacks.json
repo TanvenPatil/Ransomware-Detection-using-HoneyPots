@@ -1,0 +1,94 @@
+{
+  "attacks": [
+    {
+      "reason": "Suspicious File Drop: New file created in honeypot",
+      "file": "c:\\Users\\tanve.PREDATOR\\OneDrive\\Desktop\\ransomware_honeypot_organized\\honeypot\\RANSOM_NOTE.txt",
+      "file_name": "RANSOM_NOTE.txt",
+      "severity": "medium",
+      "time": "2026-03-06 20:26:01",
+      "timestamp": 1772808961.3336623,
+      "score": 51.9
+    },
+    {
+      "reason": "Suspicious File Drop: New file created in honeypot",
+      "file": "c:\\Users\\tanve.PREDATOR\\OneDrive\\Desktop\\ransomware_honeypot_organized\\honeypot\\RANSOM_NOTE.txt",
+      "file_name": "RANSOM_NOTE.txt",
+      "severity": "medium",
+      "time": "2026-03-06 20:26:01",
+      "timestamp": 1772808961.3487728,
+      "score": 51.9
+    },
+    {
+      "reason": "Suspicious File Drop: New file with ransomware extension",
+      "file": "c:\\Users\\tanve.PREDATOR\\OneDrive\\Desktop\\ransomware_honeypot_organized\\honeypot\\payload_dropper.exe",
+      "file_name": "payload_dropper.exe",
+      "severity": "low",
+      "time": "2026-03-06 20:26:36",
+      "timestamp": 1772808996.336981,
+      "score": 30.13
+    },
+    {
+      "reason": "Suspicious File Drop: New file with ransomware extension",
+      "file": "c:\\Users\\tanve.PREDATOR\\OneDrive\\Desktop\\ransomware_honeypot_organized\\honeypot\\payload_dropper.exe",
+      "file_name": "payload_dropper.exe",
+      "severity": "low",
+      "time": "2026-03-06 20:26:36",
+      "timestamp": 1772808996.3512955,
+      "score": 30.13
+    },
+    {
+      "reason": "Data Exfiltration: Rapid file reads (high access frequency without modification)",
+      "file": "c:\\Users\\tanve.PREDATOR\\OneDrive\\Desktop\\ransomware_honeypot_organized\\honeypot\\document.pdf",
+      "file_name": "document.pdf",
+      "severity": "medium",
+      "time": "2026-03-06 20:27:14",
+      "timestamp": 1772809034.524244,
+      "score": 52.22
+    },
+    {
+      "reason": "Data Exfiltration: Rapid file reads (high access frequency without modification)",
+      "file": "c:\\Users\\tanve.PREDATOR\\OneDrive\\Desktop\\ransomware_honeypot_organized\\honeypot\\document.pdf",
+      "file_name": "document.pdf",
+      "severity": "medium",
+      "time": "2026-03-06 20:27:14",
+      "timestamp": 1772809034.5454485,
+      "score": 52.22
+    },
+    {
+      "reason": "Ransomware: File encrypted and renamed with ransomware extension",
+      "file": "C:\\Users\\tanve\\OneDrive\\Desktop\\BE major project\\honeypot\\document.pdf.fake",
+      "file_name": "document.pdf.fake",
+      "severity": "high",
+      "time": "2026-07-28 15:17:56",
+      "timestamp": 1785232076.2358806,
+      "score": 69.75
+    },
+    {
+      "reason": "Ransomware: File encrypted and renamed with ransomware extension",
+      "file": "C:\\Users\\tanve\\OneDrive\\Desktop\\BE major project\\honeypot\\document.pdf.fake",
+      "file_name": "document.pdf.fake",
+      "severity": "high",
+      "time": "2026-07-28 15:17:56",
+      "timestamp": 1785232076.25336,
+      "score": 69.75
+    },
+    {
+      "reason": "Ransomware: File encrypted and renamed with ransomware extension",
+      "file": "C:\\Users\\tanve\\OneDrive\\Desktop\\BE major project\\honeypot\\image.jpg.fake",
+      "file_name": "image.jpg.fake",
+      "severity": "high",
+      "time": "2026-07-28 15:18:13",
+      "timestamp": 1785232093.3303502,
+      "score": 69.52
+    },
+    {
+      "reason": "Ransomware: File encrypted and renamed with ransomware extension",
+      "file": "C:\\Users\\tanve\\OneDrive\\Desktop\\BE major project\\honeypot\\image.jpg.fake",
+      "file_name": "image.jpg.fake",
+      "severity": "high",
+      "time": "2026-07-28 15:18:13",
+      "timestamp": 1785232093.3438692,
+      "score": 69.52
+    }
+  ]
+}

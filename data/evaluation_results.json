@@ -1,0 +1,251 @@
+{
+  "timestamp": "2026-02-16T20:54:00.758447",
+  "tests": [
+    {
+      "category": "Setup",
+      "name": "Python Version",
+      "status": "PASS",
+      "details": "",
+      "data": "3.14"
+    },
+    {
+      "category": "Setup",
+      "name": "Dependency: psutil",
+      "status": "PASS",
+      "details": "",
+      "data": null
+    },
+    {
+      "category": "Setup",
+      "name": "Dependency: ttkbootstrap",
+      "status": "PASS",
+      "details": "",
+      "data": null
+    },
+    {
+      "category": "Setup",
+      "name": "Dependency: matplotlib",
+      "status": "PASS",
+      "details": "",
+      "data": null
+    },
+    {
+      "category": "Setup",
+      "name": "Honeypot Folder",
+      "status": "PASS",
+      "details": "",
+      "data": {
+        "path": "C:\\Users\\snano\\OneDrive\\Desktop\\ransomware_honeypot_tkinter\\honeypot",
+        "files": 6
+      }
+    },
+    {
+      "category": "Setup",
+      "name": "Config Module",
+      "status": "PASS",
+      "details": "",
+      "data": null
+    },
+    {
+      "category": "Detection",
+      "name": "Plain Text Entropy",
+      "status": "PASS",
+      "details": "",
+      "data": {
+        "entropy": 3.0269868333592873
+      }
+    },
+    {
+      "category": "Detection",
+      "name": "Encrypted Data Entropy",
+      "status": "PASS",
+      "details": "",
+      "data": {
+        "entropy": 7.798030738746564
+      }
+    },
+    {
+      "category": "Detection",
+      "name": "Load File States",
+      "status": "PASS",
+      "details": "",
+      "data": {
+        "count": 6
+      }
+    },
+    {
+      "category": "Detection",
+      "name": "State Structure",
+      "status": "PASS",
+      "details": "",
+      "data": null
+    },
+    {
+      "category": "Alerts",
+      "name": "ENABLE_POPUP",
+      "status": "INFO",
+      "details": "",
+      "data": {
+        "value": true
+      }
+    },
+    {
+      "category": "Alerts",
+      "name": "ENABLE_EMAIL",
+      "status": "INFO",
+      "details": "",
+      "data": {
+        "value": true
+      }
+    },
+    {
+      "category": "Alerts",
+      "name": "ENABLE_KILL",
+      "status": "INFO",
+      "details": "",
+      "data": {
+        "value": false
+      }
+    },
+    {
+      "category": "Alerts",
+      "name": "ENABLE_SHUTDOWN",
+      "status": "INFO",
+      "details": "",
+      "data": {
+        "value": false
+      }
+    },
+    {
+      "category": "Alerts",
+      "name": "Log File",
+      "status": "PASS",
+      "details": "",
+      "data": null
+    },
+    {
+      "category": "Alerts",
+      "name": "Record Attack",
+      "status": "PASS",
+      "details": "",
+      "data": {
+        "count": 7
+      }
+    },
+    {
+      "category": "Risk Scoring",
+      "name": "Low Risk",
+      "status": "PASS",
+      "details": "",
+      "data": {
+        "score": 20.38,
+        "label": "Low"
+      }
+    },
+    {
+      "category": "Risk Scoring",
+      "name": "High Risk",
+      "status": "PASS",
+      "details": "",
+      "data": {
+        "score": 88.38,
+        "label": "High"
+      }
+    },
+    {
+      "category": "Risk Scoring",
+      "name": "Medium Risk",
+      "status": "PASS",
+      "details": "",
+      "data": {
+        "score": 40.94,
+        "label": "Medium"
+      }
+    },
+    {
+      "category": "Performance",
+      "name": "Entropy 1024B",
+      "status": "PASS",
+      "details": "",
+      "data": {
+        "avg_ms": 0.04262208938598633
+      }
+    },
+    {
+      "category": "Performance",
+      "name": "Entropy 8192B",
+      "status": "PASS",
+      "details": "",
+      "data": {
+        "avg_ms": 0.33486366271972656
+      }
+    },
+    {
+      "category": "Performance",
+      "name": "Entropy 65536B",
+      "status": "PASS",
+      "details": "",
+      "data": {
+        "avg_ms": 2.528719902038574
+      }
+    },
+    {
+      "category": "Performance",
+      "name": "Load File States",
+      "status": "PASS",
+      "details": "",
+      "data": {
+        "time_s": 0.0010156631469726562,
+        "files": 6
+      }
+    },
+    {
+      "category": "Integration",
+      "name": "Start Monitoring",
+      "status": "PASS",
+      "details": "",
+      "data": null
+    },
+    {
+      "category": "Integration",
+      "name": "Stop Monitoring",
+      "status": "PASS",
+      "details": "",
+      "data": null
+    },
+    {
+      "category": "Integration",
+      "name": "Export Stats",
+      "status": "PASS",
+      "details": "",
+      "data": null
+    },
+    {
+      "category": "Security",
+      "name": "ENABLE_KILL",
+      "status": "PASS",
+      "details": "",
+      "data": null
+    },
+    {
+      "category": "Security",
+      "name": "ENABLE_SHUTDOWN",
+      "status": "PASS",
+      "details": "",
+      "data": null
+    },
+    {
+      "category": "Security",
+      "name": "Honeypot Writable",
+      "status": "PASS",
+      "details": "",
+      "data": null
+    }
+  ],
+  "summary": {
+    "total": 29,
+    "passed": 25,
+    "failed": 0,
+    "warnings": 0
+  }
+}

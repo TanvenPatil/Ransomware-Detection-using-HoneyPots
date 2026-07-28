@@ -1,0 +1,22 @@
+# Ransomware Honeypot - Python Dependencies (Tkinter UI)
+
+# Core dependencies
+psutil>=5.9.0              # Process monitoring and system info
+
+# Desktop GUI dependencies
+ttkbootstrap>=1.10.0       # Modern themed tkinter widgets
+matplotlib>=3.5.0          # Real-time charts and graphs
+
+# Standard library (included with Python):
+# - tkinter (GUI framework - built-in on most systems)
+# - hashlib (file integrity checking)
+# - json (data storage)
+# - threading (async monitoring)
+# - logging (alerts and logs)
+# - smtplib (email alerts)
+# - os, sys, time, math, collections
+
+# Platform-specific (Windows only):
+# - ctypes (for Windows popups)
+# - winsound (for Windows audio alerts)
+# Note: On Linux/Mac, popups and beeps will be disabled gracefully

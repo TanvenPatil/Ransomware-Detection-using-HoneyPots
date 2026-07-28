@@ -1,0 +1,53 @@
+{
+  "attacks": [
+    {
+      "reason": "Suspicious File Drop: New file created in honeypot",
+      "file": "C:\\Users\\snano\\OneDrive\\Desktop\\ransomware_honeypot_tkinter\\honeypot\\document.pdf.fake",
+      "severity": "medium",
+      "time": "2026-02-15 19:47:38",
+      "score": 50.52
+    },
+    {
+      "reason": "Suspicious File Drop: New file created in honeypot",
+      "file": "C:\\Users\\snano\\OneDrive\\Desktop\\ransomware_honeypot_tkinter\\honeypot\\image.jpg.fake",
+      "severity": "low",
+      "time": "2026-02-15 19:47:50",
+      "score": 27.32
+    },
+    {
+      "reason": "Suspicious File Drop: New file created in honeypot",
+      "file": "C:\\Users\\snano\\OneDrive\\Desktop\\ransomware_honeypot_tkinter\\honeypot\\photo.jpg.fake",
+      "severity": "low",
+      "time": "2026-02-15 19:48:01",
+      "score": 27.32
+    },
+    {
+      "reason": "Suspicious File Drop: New file created in honeypot",
+      "file": "C:\\Users\\snano\\OneDrive\\Desktop\\ransomware_honeypot_tkinter\\honeypot\\readme.txt.fake",
+      "severity": "medium",
+      "time": "2026-02-15 19:48:11",
+      "score": 46.79
+    },
+    {
+      "reason": "Test Attack",
+      "file": "test_file.txt",
+      "severity": "medium",
+      "time": "2026-02-15 19:48:38",
+      "score": 50.0
+    },
+    {
+      "reason": "Test Attack",
+      "file": "test_file.txt",
+      "severity": "medium",
+      "time": "2026-02-16 20:52:09",
+      "score": 50.0
+    },
+    {
+      "reason": "Test Attack",
+      "file": "test_file.txt",
+      "severity": "medium",
+      "time": "2026-02-16 20:54:01",
+      "score": 50.0
+    }
+  ]
+}
